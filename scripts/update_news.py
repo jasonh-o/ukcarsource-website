@@ -79,7 +79,7 @@ def render(items):
     <ul class="news-list">
 {rows}
     </ul>
-    <p class="news-note">Headlines about the brands we source, from Autocar, Auto Express and Motor1 UK, updated daily. Links open the original article.</p>
+    <p class="news-note">Headlines about the brands we source, from Autocar, Auto Express and Motor1 UK, updated daily.</p>
   </div>
   {END}"""
 
