@@ -96,3 +96,19 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* Enquiry forms: send to Formspree in the background, then show our own thank-you page.
+   Formspree's free plan ignores _next, so without this buyers land on Formspree's page
+   and the generate_lead event never fires. If anything fails, the form submits normally. */
+(function () {
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (e.defaultPrevented || !window.fetch || !window.FormData || !/formspree\.io\/f\//.test(f.action || '')) return;
+    e.preventDefault();
+    var b = f.querySelector('button:not([type="button"]),[type="submit"]'), label = b && b.innerHTML;
+    if (b) { b.disabled = true; b.textContent = 'Sending…'; }
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      .then(function (r) { if (!r.ok) throw r; location.href = '/thank-you.html'; })
+      .catch(function () { if (b) { b.disabled = false; b.innerHTML = label; } HTMLFormElement.prototype.submit.call(f); });
+  });
+})();
