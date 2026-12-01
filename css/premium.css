@@ -237,3 +237,5 @@ a[href="export.html"][style*="background:var(--orange)"]:hover{border-color:rgba
 .sl-deals figure{margin:0;background:#161616;border:1px solid rgba(255,255,255,.12);border-radius:4px;overflow:hidden}
 .sl-deals img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .sl-deals figcaption{padding:10px 14px;font-size:.92rem}.sl-deals b{display:block;color:#fff}
+.sl-deals.three{grid-template-columns:repeat(3,minmax(0,1fr))}.sl-deals.three figcaption{font-size:.85rem}
+@media(max-width:600px){.sl-deals.three{grid-template-columns:1fr}}
