@@ -290,3 +290,5 @@ a.whatsapp-btn.whatsapp-btn.wa-second{bottom:92px!important}
 .sl-cta a:hover{border-color:#fff}
 .sl-deals[data-more],.sl-deals{grid-template-columns:1fr 1fr}
 @media(max-width:600px){.sl-deals{gap:10px}.sl-deals figcaption{padding:8px 10px;font-size:.78rem;line-height:1.35}}
+/* brand-page heroes: keep text clear of the menu bar on short screens (phone landscape) */
+@media(min-width:769px){.page-hero .hero-content{padding-top:max(clamp(60px,8vh,100px),150px)!important}}
