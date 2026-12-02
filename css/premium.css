@@ -239,3 +239,19 @@ a[href="export.html"][style*="background:var(--orange)"]:hover{border-color:rgba
 .sl-deals figcaption{padding:10px 14px;font-size:.92rem}.sl-deals b{display:block;color:#fff}
 /* Tables: space between columns (1 Dec 2026) */
 table.data-table th:not(:last-child),table.data-table td:not(:last-child){padding-right:16px}
+
+/* Floating WhatsApp / LINE: round brand-colour icons on every page (2 Dec 2026). Doubled selectors beat the older page-level rules. */
+a.whatsapp-btn.whatsapp-btn{bottom:24px!important;right:24px!important;left:auto!important;width:56px!important;height:56px!important;min-height:0!important;padding:0!important;border-radius:50%!important;justify-content:center!important;background:#25D366!important;border:0!important;box-shadow:0 6px 18px rgba(0,0,0,.45)!important;overflow:visible!important}
+a.whatsapp-btn.whatsapp-btn svg{width:28px!important;height:28px!important;fill:#fff!important}
+a.whatsapp-btn.whatsapp-btn .wa-long{display:none!important}
+a.whatsapp-btn.whatsapp-btn .wa-short{display:inline!important;position:absolute;right:68px;top:50%;transform:translateY(-50%);white-space:nowrap;background:rgba(14,14,14,.92);color:#fff;border:1px solid rgba(255,255,255,.16);border-radius:3px;padding:7px 12px;font-size:.78rem;letter-spacing:.04em;text-shadow:none;opacity:0;pointer-events:none;transition:opacity .2s}
+a.whatsapp-btn.whatsapp-btn:hover .wa-short{opacity:1}
+a.whatsapp-btn.whatsapp-btn:hover{background:#1EBE5A!important;transform:translateY(-2px)}
+a.line-btn.line-btn{bottom:92px!important;right:24px!important;left:auto!important;width:56px!important;height:56px!important;min-height:0!important;padding:0!important;border-radius:50%!important;justify-content:center!important;align-items:center!important;background:#06C755!important;border:0!important;box-shadow:0 6px 18px rgba(0,0,0,.45)!important;font-size:.74rem!important;letter-spacing:.02em!important}
+a.line-btn.line-btn span{display:none!important}
+@media(max-width:768px){
+  a.whatsapp-btn.whatsapp-btn{bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;right:16px!important;width:52px!important;height:52px!important}
+  a.whatsapp-btn.whatsapp-btn .wa-short{display:none!important}
+  a.line-btn.line-btn{bottom:calc(78px + env(safe-area-inset-bottom,0px))!important;right:16px!important;width:52px!important;height:52px!important}
+  html body{padding-bottom:0!important}
+}
