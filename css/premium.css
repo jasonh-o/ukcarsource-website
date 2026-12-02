@@ -266,3 +266,14 @@ a.line-btn.line-btn span{display:none!important}
 .sl-quote .btn-ol{background:none!important;border:0!important;padding:0!important;color:#cfc8bb!important;font-size:.74rem!important;letter-spacing:.1em;text-transform:uppercase;font-weight:600;text-decoration:none}
 .sl-quote .btn-ol::after{content:" \2192"}
 .sl-quote .btn-ol:hover{color:#fff!important}
+/* language link (was bordered button) — quiet flag link like the Thai guide */
+.btn-thai{display:inline-flex!important;align-items:center;gap:8px;border:0!important;background:none!important;padding:0!important;margin-right:22px!important;color:#cfc8bb!important;font-family:inherit!important;font-size:.9rem!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;vertical-align:middle;text-decoration:none}
+.btn-thai .gflag{width:20px!important;height:20px!important}
+.btn-thai:hover{color:#fff!important}
+.th-link,.btn-thai+a,.th-link+a{vertical-align:middle}
+/* shipped-cars cards on guides: one photo changes at a time */
+.sl-deals[data-more] figure{position:relative}
+.sl-deals .gp-new{position:absolute;top:0;left:0;opacity:0;transition:opacity .9s ease}
+.sl-deals .gp-new.on{opacity:1}
+.sl-deals figcaption{transition:opacity .45s ease}
+.sl-deals figcaption.fade{opacity:0}
