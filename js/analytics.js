@@ -40,13 +40,29 @@
   }
   function slug(v) { return String(v || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 
+  // WhatsApp reference code: tells you which page an enquiry came from, e.g. "(Ref: GUIDE-THAILAND)"
+  function waRef() {
+    var p = location.pathname.replace(/^.*\//, '').replace(/\.html$/, '');
+    var fixed = { '': 'HOME', 'index': 'HOME', 'uk-cars-for-export': 'DEALS', 'trade-dealer-supply': 'TRADE', 'arrivals': 'ARRIVALS' };
+    if (fixed[p] !== undefined) return fixed[p];
+    if (/^guide-/.test(p)) return 'GUIDE-' + pageMarket().toUpperCase().replace(/^GENERAL$/, p.replace(/^guide-/, '').toUpperCase());
+    if (/^export-/.test(p)) return 'EXP-' + p.replace(/^export-/, '').toUpperCase();
+    return p.replace(/-export$/, '').toUpperCase();
+  }
+  function addWaRef(a) {
+    var href = a.getAttribute('href'), i = href.indexOf('text='), code = '(Ref: ' + waRef() + ') ';
+    var text = i > -1 ? decodeURIComponent(href.slice(i + 5).split('&')[0]) : '';
+    if (text.indexOf('(Ref: ') > -1) return;
+    a.setAttribute('href', href.split('?')[0] + '?text=' + encodeURIComponent(code + text));
+  }
+
   // Lead tracking
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.getAttribute('href');
     var base = { page_path: location.pathname, market: pageMarket(), link_text: (a.textContent || '').trim().slice(0, 60) };
-    if (href.indexOf('wa.me/') > -1) track('whatsapp_click', base);
+    if (href.indexOf('wa.me/') > -1) { addWaRef(a); track('whatsapp_click', base); }
     else if (href.indexOf('line.me/') > -1) track('line_click', base);
     else if (href.indexOf('mailto:') === 0) track('email_click', base);
   }, true);
