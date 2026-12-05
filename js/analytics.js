@@ -82,13 +82,16 @@
       '#ukcs-consent p{margin:0 0 12px}#ukcs-consent .b{display:flex;gap:10px;flex-wrap:wrap}' +
       '#ukcs-consent button{font-family:inherit;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;padding:10px 18px;border-radius:3px;cursor:pointer;border:1px solid #e07b20}' +
       '#ukcs-consent .y{background:#e07b20;color:#fff}#ukcs-consent .n{background:transparent;color:#ddd;border-color:#555}' +
-      '@media(max-width:768px){#ukcs-consent{bottom:calc(66px + env(safe-area-inset-bottom,0px))}}';
+      '#ukcs-consent .s{display:none}' +
+      '@media(max-width:768px){#ukcs-consent{left:10px;right:10px;bottom:calc(66px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;padding:10px 12px;font-size:.78rem;line-height:1.35;border-top-width:2px}' +
+        '#ukcs-consent p{margin:0;flex:1 1 auto;min-width:0}#ukcs-consent .l{display:none}#ukcs-consent .s{display:inline}' +
+        '#ukcs-consent .b{flex:0 0 auto;gap:6px;flex-wrap:nowrap}#ukcs-consent button{padding:8px 11px;font-size:.72rem}}';
     document.head.appendChild(css);
     var d = document.createElement('div');
     d.id = 'ukcs-consent';
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-label', 'Cookie consent');
-    d.innerHTML = '<p>We use cookies to understand how visitors use our website (Google Analytics). No advertising cookies. Is that OK?</p>' +
+    d.innerHTML = '<p><span class="l">We use cookies to understand how visitors use our website (Google Analytics). No advertising cookies. Is that OK?</span><span class="s">Analytics cookies only, no advertising. OK?</span></p>' +
       '<div class="b"><button class="y" type="button">Accept</button><button class="n" type="button">Decline</button></div>';
     document.body.appendChild(d);
     d.querySelector('.y').onclick = function () { store('granted'); d.remove(); loadGA(); };
