@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trading Application | Open a Trade Account | UK Car Source</title>
+<meta name="description" content="Apply online for a UK Car Source trading account. For dealers, importers and fleets buying UK and German vehicles for export. About 10 minutes.">
+<style>@font-face {font-family: 'Barlow';font-style: normal;font-weight: 300;font-display: swap;src: url('/fonts/barlow-300.woff2') format('woff2');} @font-face {font-family: 'Barlow';font-style: normal;font-weight: 400;font-display: swap;src: url('/fonts/barlow-400.woff2') format('woff2');} @font-face {font-family: 'Barlow';font-style: normal;font-weight: 500;font-display: swap;src: url('/fonts/barlow-500.woff2') format('woff2');} @font-face {font-family: 'Barlow';font-style: normal;font-weight: 600;font-display: swap;src: url('/fonts/barlow-600.woff2') format('woff2');} @font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 300;font-display: swap;src: url('/fonts/barlow-condensed-300.woff2') format('woff2');} @font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 400;font-display: swap;src: url('/fonts/barlow-condensed-400.woff2') format('woff2');} @font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 600;font-display: swap;src: url('/fonts/barlow-condensed-600.woff2') format('woff2');} @font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 700;font-display: swap;src: url('/fonts/barlow-condensed-700.woff2') format('woff2');} @font-face {font-family: 'Barlow Condensed';font-style: normal;font-weight: 800;font-display: swap;src: url('/fonts/barlow-condensed-800.woff2') format('woff2');}</style>
+<style>
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:#e07b20;--orange-light:#f08c2a;
+  --dark:#0a0a0a;--dark2:#0d0d0d;--dark3:#141414;
+  --white:#fff;--max:1400px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow',sans-serif;background:var(--dark);color:var(--white);overflow-x:hidden}
+/* NAV */
+nav{position:fixed;top:0;left:0;width:100%;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(18px,4vw,48px);background:linear-gradient(to bottom,rgba(0,0,0,.65) 0%,rgba(0,0,0,0) 100%);transition:background .3s,padding .3s;min-height:72px}
+nav.scrolled{background:rgba(0,0,0,.97);box-shadow:0 2px 24px rgba(0,0,0,.6);padding:12px clamp(18px,4vw,48px)}
+.logo-wrap{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
+.logo-wrap img{width:clamp(110px,11vw,175px);max-width:175px;height:auto;object-fit:contain;display:block}
+.logo-fallback{display:none;font-family:'Barlow Condensed',sans-serif;font-size:1.2rem;font-weight:800;color:#fff}
+.logo-fallback em{color:var(--orange);font-style:normal}
+.nav-links{display:flex;gap:clamp(10px,1.8vw,22px);list-style:none}
+.nav-links a{font-family:'Barlow',sans-serif;font-weight:500;font-size:clamp(.64rem,.8vw,.74rem);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--white);transition:color .2s;white-space:nowrap;padding-bottom:2px}
+.nav-links a:hover,.nav-links a.active{color:var(--orange)}
+.nav-links a.active{border-bottom:2px solid var(--orange)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px 4px;background:none;border:none}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--white);transition:all .3s}
+/* TYPOGRAPHY */
+.eyebrow{font-size:clamp(.62rem,.8vw,.72rem);font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.divider{width:54px;height:2px;background:var(--orange);margin:14px 0 22px}
+.section-label{font-size:clamp(.62rem,.75vw,.7rem);font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.section-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,3.5vw,3rem);font-weight:700;line-height:1.08;margin-bottom:16px}
+.section-title span{color:var(--orange)}
+p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:14px}
+/* HERO base */
+.page-hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero-overlay{position:absolute;inset:0}
+.hero-content{position:relative;z-index:2;padding:clamp(100px,12vh,140px) clamp(22px,6vw,80px) clamp(60px,8vh,100px);max-width:var(--max);width:100%}
+.hero-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.4rem,6vw,5.5rem);font-weight:700;line-height:1.02;text-transform:uppercase;letter-spacing:.02em;margin-bottom:16px;text-shadow:0 2px 20px rgba(0,0,0,.5)}
+.hero-sub{font-size:clamp(.9rem,1.2vw,1rem);font-weight:300;color:#ddd;max-width:min(520px,90vw);line-height:1.75;margin-bottom:10px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+/* BUTTONS */
+.btn-orange{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:clamp(.88rem,1.1vw,.96rem);font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 32px;border-radius:3px;transition:background .2s,transform .15s}
+.btn-orange:hover{background:var(--orange-light);transform:translateY(-2px)}
+.btn-ghost{display:inline-block;background:transparent;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);font-family:'Barlow Condensed',sans-serif;font-size:clamp(.88rem,1.1vw,.96rem);font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 32px;border-radius:3px;transition:border-color .2s,color .2s}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.cta-group{display:flex;gap:16px;flex-wrap:wrap}
+/* FOOTER */
+footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,32px) clamp(22px,6vw,80px);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.flogo{font-family:'Barlow',sans-serif;font-size:clamp(.78rem,1vw,.9rem);font-weight:300;letter-spacing:.18em;text-transform:uppercase;color:#fff}
+.fcopy{font-size:.7rem;color:#aaa}
+.flinks{display:flex;gap:clamp(12px,1.5vw,20px);flex-wrap:wrap;align-items:center}
+.flinks a{font-size:.7rem;color:#aaa;text-decoration:none;transition:color .2s;padding:6px 0;display:inline-block}
+.flinks a:hover{color:var(--orange);text-decoration:underline}
+/* WHATSAPP */
+.whatsapp-btn{position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;padding:12px 18px 12px 14px;border-radius:50px;box-shadow:0 4px 20px rgba(37,211,102,.4);font-family:'Barlow',sans-serif;font-size:.82rem;font-weight:600;transition:transform .2s}
+.whatsapp-btn:hover{transform:translateY(-3px)}
+.whatsapp-btn svg{width:22px;height:22px;fill:#fff;flex-shrink:0}
+.whatsapp-text{white-space:nowrap}
+/* RESPONSIVE */
+@media(max-width:1000px){
+  .nav-toggle{display:flex}
+  .nav-links{display:none;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:rgba(0,0,0,.99);border-top:1px solid #222;z-index:999}
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid #1a1a1a}
+  .nav-links a{display:block;padding:14px 24px;font-size:.88rem}
+  .nav-links a.active{border-bottom:none;color:var(--orange)}
+}
+@media(max-width:768px){
+  footer{flex-direction:column;align-items:flex-start;gap:16px}
+  .cta-group{flex-direction:column}
+  .whatsapp-btn{bottom:18px;right:18px;border-radius:50%;width:52px;height:52px;padding:0;justify-content:center}
+  .whatsapp-btn svg{width:26px;height:26px}
+  .whatsapp-text{display:none}
+}
+
+
+#ta-hero .hero-bg{background-image:url('images/trade-hero.webp');background-position:center 55%}
+#ta-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
+.contact-body{max-width:var(--max);margin:0 auto;padding:clamp(56px,7vw,88px) clamp(22px,6vw,80px)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+.contact-info-item{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.c-icon{width:44px;height:44px;border:2px solid var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.c-icon svg{width:18px;height:18px;fill:none;stroke:var(--orange);stroke-width:2}
+.c-label{font-size:.66rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+.c-value{font-size:clamp(.9rem,1.1vw,1rem);font-weight:500}
+.enquiry-form{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:clamp(22px,3vw,32px)}
+.enquiry-form h3{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.15rem,1.6vw,1.35rem);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:20px;color:#fff}
+.form-row{margin-bottom:14px}
+.form-row label{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:6px}
+.form-row input,.form-row textarea,.form-row select{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:3px;padding:11px 14px;color:#fff;font-family:'Barlow',sans-serif;font-size:clamp(.88rem,1vw,.92rem);transition:border-color .2s;outline:none}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--orange);background:rgba(255,255,255,.09)}
+.form-row textarea{resize:vertical;min-height:110px}
+.form-row select option{background:#111;color:#fff}
+.form-row input::placeholder,.form-row textarea::placeholder{color:#484848}
+.btn-submit{width:100%;background:var(--orange);color:#fff;border:none;padding:14px 28px;font-family:'Barlow Condensed',sans-serif;font-size:clamp(.95rem,1.2vw,1.05rem);font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;border-radius:3px;transition:background .2s,transform .1s;margin-top:4px}
+.btn-submit:hover{background:var(--orange-light);transform:translateY(-1px)}
+.features-bar{display:grid;grid-template-columns:repeat(4,1fr);background:rgba(0,0,0,.92);border-top:1px solid rgba(255,255,255,.07)}
+.feat{padding:clamp(16px,2vw,24px);text-align:center;border-right:1px solid rgba(255,255,255,.07)}
+.feat:last-child{border-right:none}
+.feat svg{width:28px;height:28px;stroke:var(--orange);fill:none;stroke-width:1.5;margin-bottom:10px}
+.feat-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(.72rem,.9vw,.78rem);font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.feat-desc{font-size:clamp(.66rem,.8vw,.71rem);color:#999;line-height:1.45}
+@media(max-width:768px){
+  .contact-grid{grid-template-columns:1fr;gap:28px}
+  .features-bar{grid-template-columns:repeat(2,1fr)}
+  .feat:nth-child(2){border-right:none}
+  .feat:nth-child(3){border-top:1px solid rgba(255,255,255,.07)}
+}
+
+/* Logo standardised */
+.logo-wrap img{width:clamp(110px,11vw,175px);max-width:175px;height:auto;object-fit:contain;display:block}
+@media(max-width:768px){.logo-wrap img{width:110px;max-width:110px}}
+
+/* ═══════════════════════════════════════════
+   MOBILE — Image top, text below, logo clear
+   Desktop/tablet: unchanged
+═══════════════════════════════════════════ */
+@media(max-width:768px){
+
+  /* NAV always solid + visible */
+  nav{background:rgba(0,0,0,.97)!important;padding:10px 16px!important;min-height:58px!important}
+  .logo-wrap img{width:88px!important;max-width:88px!important}
+
+  /* PAGE HERO — image block on top, text block below */
+  .page-hero{min-height:0!important;height:auto!important;display:block!important;padding-top:0!important;overflow:visible!important}
+  .hero-bg{display:block!important;position:relative!important;inset:unset!important;width:100%!important;aspect-ratio:4/3!important;background-size:cover!important;background-position:center top!important;margin-top:58px}
+  .hero-overlay{display:none!important}
+  .hero-content{position:relative!important;z-index:1!important;background:#0a0a0a!important;padding:20px 16px 28px!important;width:100%!important;height:auto!important;display:block!important}
+  .hero-title{font-size:clamp(1.6rem,6.5vw,2.1rem)!important;margin-bottom:8px!important;text-shadow:none!important;line-height:1.08!important}
+  .hero-sub{font-size:clamp(.84rem,3.4vw,.92rem)!important;max-width:100%!important;margin-bottom:8px!important;color:#bbb!important;text-shadow:none!important}
+  .hero-body{display:block!important;font-size:clamp(.8rem,3vw,.86rem)!important;color:#888!important;margin-bottom:10px!important}
+  .eyebrow{margin-bottom:6px!important}
+  .divider{margin:8px 0 14px!important}
+  .hero-cta,.btn-primary,.btn-orange{display:block!important;text-align:center!important;width:100%!important;margin-top:14px!important}
+  .btn-secondary,.btn-ghost{display:block!important;text-align:center!important;width:100%!important;margin-top:10px!important}
+  .cta-group{flex-direction:column!important;gap:10px!important}
+
+  /* COUNTRY HERO — same pattern */
+  .country-hero{min-height:0!important;height:auto!important;display:block!important;padding-top:0!important;align-items:unset!important;overflow:visible!important}
+  .country-hero-bg{display:block!important;position:relative!important;inset:unset!important;width:100%!important;aspect-ratio:4/3!important;background-size:cover!important;background-position:center top!important;margin-top:58px}
+  .country-hero-overlay{display:none!important}
+  .country-hero-content{position:relative!important;background:#0a0a0a!important;padding:18px 16px 24px!important;width:100%!important;max-width:100%!important;height:auto!important}
+  .country-flag-large{font-size:1.8rem!important;margin-bottom:8px!important;display:block!important}
+  .country-hero h1{font-size:clamp(1.6rem,6.5vw,2.1rem)!important;margin-bottom:8px!important;text-shadow:none!important}
+  .country-hero p{font-size:clamp(.82rem,3.2vw,.9rem)!important;max-width:100%!important;margin-bottom:12px!important;color:#bbb!important}
+  .breadcrumb{display:block!important;margin-bottom:10px!important;font-size:.66rem!important}
+
+  /* ANIMATED EXPORT HERO */
+  .export-hero{display:block!important;min-height:0!important;padding-top:0!important}
+  .eh-left{background:#0a0a0a!important;padding:18px 16px 22px!important;order:2}
+  .eh-right{height:200px!important;display:block!important;order:1;margin-top:58px}
+  .eh-title{font-size:clamp(1.5rem,6vw,1.9rem)!important}
+  .eh-desc{font-size:clamp(.82rem,3.2vw,.9rem)!important;color:#bbb!important}
+  .eh-subtitle{font-size:.68rem!important;margin-bottom:10px!important}
+  .eh-cta{display:block!important;text-align:center!important;width:100%!important}
+  .eh-transport-cards{gap:5px!important;margin-bottom:18px!important}
+  .eh-tc{font-size:.64rem!important;padding:5px 9px!important}
+  .eh-flag-card{margin-bottom:14px!important}
+  .eh-breadcrumb{margin-bottom:10px!important;font-size:.64rem!important}
+
+  /* QUICK LINKS */
+  .quick-strip{grid-template-columns:repeat(2,1fr)!important}
+  .qs-item:nth-child(2){border-right:none!important}
+  .qs-item:nth-child(3){border-top:1px solid #1a1a1a!important}
+  .qs-item{padding:16px 12px!important}
+  .qs-icon{width:20px!important;height:20px!important;margin-bottom:7px!important}
+  .qs-title{font-size:.86rem!important}
+  .qs-desc{font-size:.7rem!important;line-height:1.4!important}
+  .qs-arrow{font-size:.64rem!important}
+
+  /* TRUST STRIP */
+  .trust-strip{grid-template-columns:repeat(2,1fr)!important}
+  .trust-item:nth-child(2){border-right:none!important}
+  .trust-item:nth-child(3){border-top:1px solid #1e1e1e!important}
+  .trust-item{padding:18px 10px!important}
+  .trust-num{font-size:.88rem!important}
+  .trust-label{font-size:.64rem!important}
+
+  /* TYPOGRAPHY */
+  .section-title,h2{font-size:clamp(1.4rem,5.5vw,1.85rem)!important;line-height:1.1!important}
+  h1{font-size:clamp(1.6rem,7vw,2.2rem)!important}
+  p{font-size:clamp(.84rem,3.2vw,.9rem)!important;line-height:1.68!important}
+  .section-label{font-size:.64rem!important;letter-spacing:.16em!important}
+
+  /* HOME SECTIONS */
+  .home-sourcing{grid-template-columns:1fr!important}
+  .hs-right{display:none!important}
+  .hs-left{padding:28px 16px!important;background:var(--dark)!important}
+  .hs-left h2{font-size:clamp(1.2rem,5vw,1.6rem)!important}
+  .home-about-inner{grid-template-columns:1fr!important}
+  .home-about-img{display:none!important}
+  .home-about-creds{grid-template-columns:1fr 1fr!important}
+
+  /* GALLERY */
+  .gallery-grid{grid-template-columns:repeat(2,1fr)!important;gap:6px!important}
+  .arrivals-inner{padding-left:12px!important;padding-right:12px!important}
+  .arrivals-page{padding-top:80px!important}
+
+  /* ABOUT */
+  .about-grid{grid-template-columns:1fr!important}
+  .about-body{padding:28px 16px!important}
+
+  /* CONTACT */
+  .contact-grid{grid-template-columns:1fr!important;gap:22px!important}
+  .contact-body{padding:28px 16px!important}
+  .features-bar{grid-template-columns:repeat(2,1fr)!important}
+  .feat:nth-child(2){border-right:none!important}
+  .feat:nth-child(3){border-top:1px solid rgba(255,255,255,.07)!important}
+  .feat{padding:12px 8px!important}
+
+  /* COUNTRY PAGES */
+  .country-body{padding:24px 14px!important}
+  .country-grid{grid-template-columns:1fr!important;gap:18px!important}
+  .country-sidebar{order:-1!important}
+  .shipping-options{grid-template-columns:1fr!important;gap:8px!important}
+  .info-table td:first-child{width:36%!important;font-size:.66rem!important}
+  .info-table td{font-size:.82rem!important;padding:10px 0!important}
+  .related-grid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))!important}
+  .countries-grid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr))!important}
+
+  /* FOOTER */
+  footer{flex-direction:column!important;align-items:flex-start!important;gap:12px!important;padding:18px 16px!important}
+  .flinks{gap:10px!important;flex-wrap:wrap!important}
+  .flinks a{font-size:.66rem!important}
+  .fcopy{font-size:.64rem!important}
+
+  /* WHATSAPP */
+  .whatsapp-btn{bottom:14px!important;right:14px!important;border-radius:50%!important;width:46px!important;height:46px!important;padding:0!important;justify-content:center!important}
+  .whatsapp-btn svg{width:22px!important;height:22px!important}
+  .whatsapp-text{display:none!important}
+}
+
+/* wa-standard */.whatsapp-btn{position:fixed!important;bottom:28px!important;right:28px!important;left:auto!important;z-index:999!important;display:flex!important;align-items:center!important;gap:10px!important;background:#25D366!important;color:#fff!important;text-decoration:none!important;padding:12px 18px 12px 14px!important;border-radius:50px!important;width:auto!important;height:auto!important;box-shadow:0 4px 20px rgba(37,211,102,.4)!important;font-family:'Barlow',sans-serif!important;font-size:.82rem!important;font-weight:600!important}.whatsapp-btn svg{width:22px!important;height:22px!important;fill:#fff!important;flex-shrink:0}.whatsapp-btn .wa-short{display:inline!important}.whatsapp-btn .wa-long{display:none!important}@media(max-width:768px){.whatsapp-btn{bottom:0!important;right:0!important;left:0!important;border-radius:0!important;justify-content:center!important;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))!important;font-size:.92rem!important;box-shadow:0 -2px 16px rgba(0,0,0,.35)!important}.whatsapp-btn .wa-short{display:none!important}.whatsapp-btn .wa-long{display:inline!important}body{padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))!important}}
+</style>
+  <link rel="preload" as="image" href="images/trade-hero.webp">
+  <meta property="og:title" content="Trading Application | Open a Trade Account | UK Car Source">
+  <meta property="og:description" content="Apply online for a UK Car Source trading account. For dealers, importers and fleets buying UK and German vehicles for export. About 10 minutes.">
+  <meta property="og:image" content="https://www.ukcarsource.com/images/ucs-share-banner.jpg">
+  <meta property="og:url" content="https://www.ukcarsource.com/trading-application.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.ukcarsource.com/trading-application.html">
+<script src="/js/analytics.js" defer></script>
+<link rel="stylesheet" href="/css/premium.css?v=20261202f">
+<link rel="stylesheet" href="/css/trading-application.css?v=1">
+<style>.hx{position:relative}.xt{display:inline-block;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px 2px 4px 5px;line-height:1}.xt::after{content:"";display:inline-block;width:5px;height:5px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:translateY(-3px) rotate(45deg)}
+.xm{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#0b0b0b;border:1px solid #2a2a2a;border-radius:4px;padding:20px 24px;gap:34px;box-shadow:0 14px 40px rgba(0,0,0,.7);z-index:1001}.hx::after{content:"";position:absolute;left:-30px;right:-30px;top:100%;height:14px;display:none}
+.xm b{display:block;font-family:'Barlow',sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#999;font-weight:600;margin-bottom:8px}.nav-links .xm a{display:block;border:0!important;padding:7px 0!important;font-size:.86rem!important;letter-spacing:.02em!important;text-transform:none!important;color:#eee!important}.nav-links .xm a:hover,.nav-links .xm a:focus{text-decoration:underline!important;text-underline-offset:4px}
+@media(min-width:1001px){.xt{padding:0 2px 0 5px;height:8px;line-height:8px;vertical-align:baseline}.xm{margin-top:10px}.hx:hover .xm,.hx:focus-within .xm,.hx.o .xm{display:flex}.hx:hover::after{display:block}.hx.c .xm{display:none!important}}
+@media(max-width:1000px){.nav-links{max-height:calc(100vh - 70px);overflow-y:auto}.hx{display:flex;flex-wrap:wrap;align-items:center}.hx>a{flex:1}.xt{padding:14px 26px}.hx.o .xt::after{transform:translateY(1px) rotate(225deg)}.xm{position:static;transform:none;width:100%;border:0;border-radius:0;box-shadow:none;padding:4px 24px 14px 36px;gap:0;background:#111}.hx.o .xm{display:block}.xm b{margin:12px 0 2px}}
+</style></head>
+<body>
+<nav id="main-nav">
+  <a href="/" class="logo-wrap">
+    <img src="images/logo-ivory.webp" alt="UK Car Source: premium vehicle sourcing and export specialists" onerror="this.style.display='none';this.parentElement.querySelector('.logo-fallback').style.display='block'" width="175" height="116">
+    <span class="logo-fallback">UK<em>CAR</em> SOURCE</span>
+  </a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="arrivals.html">Arrivals</a></li>
+    <li class="hx"><a href="sourcing.html">Sourcing</a><button type="button" class="xt" aria-label="Show sourcing menu" aria-expanded="false" aria-controls="sm"></button><div class="xm" id="sm"><div><b>Sourcing</b><a href="/sourcing.html">Sourcing Overview</a><a href="/uk-car-buying-service.html">Car Finder (UK Buyers)</a><a href="/parts.html">Parts</a></div></div></li>
+    <li class="hx"><a href="export.html">Export</a><button type="button" class="xt" aria-label="Show export menu" aria-expanded="false" aria-controls="xm"></button><div class="xm" id="xm"><div><b>Buy</b><a href="/export.html">Export Overview</a><a href="/uk-cars-for-export.html">New Car Deals</a><a href="/cars-from-germany-export.html">Left-Hand Drive</a><a href="/commercial-vehicle-export.html">Commercial</a><a href="/parts.html">Parts</a></div><div><b>Dealers &amp; Fleets</b><a href="/toyota-hilux-commuter-export.html">New Toyota Hilux &amp; Commuter</a><a href="/kia-hybrid-caribbean-dealers.html">New Kia Hybrids</a></div><div><b>Prestige</b><a href="/rolls-royce-export.html">Rolls-Royce</a><a href="/bentley-export.html">Bentley</a><a href="/mercedes-export.html">Mercedes-Benz</a><a href="/land-rover-export.html">Land Rover</a><a href="/porsche-export.html">Porsche</a><a href="/audi-export.html">Audi</a></div><div><b>Where</b><a href="/export.html#destinations">All Countries</a><a href="/asia-rhd-vehicle-export.html">Asia</a><a href="/caribbean-vehicle-export.html">Caribbean</a></div></div></li>
+    <li><a href="trade-dealer-supply.html" class="active">Trade</a></li>
+    <li><a href="market-insights.html">Insights</a></li>
+    <li><a href="guides.html">Guides</a></li>
+    <li><a href="how-it-works.html">How It Works</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li class="nav-ph"><a href="tel:+447831921254" aria-label="Call or WhatsApp +44 7831 921254" title="Call or WhatsApp +44 7831 921254"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a></li>
+  </ul>
+</nav>
+
+
+<main>
+<section id="ta-hero" class="page-hero" style="min-height:52vh">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="eyebrow">For Dealers, Importers &amp; Fleets</div>
+    <div class="divider"></div>
+    <h1 class="hero-title">Trading<br><span style="color:var(--orange)">Application</span></h1>
+    <p class="hero-sub">Open a trading account with UK Car Source. It takes about 10 minutes, and you only do it once.</p>
+  </div>
+</section>
+
+<div class="ta-wrap">
+  <aside class="ta-side">
+    <div class="section-label">Before You Start</div>
+    <div class="divider"></div>
+    <h2 class="ta-h2">What You Will Need</h2>
+    <ul class="ta-list">
+      <li>Company registration certificate or trade licence</li>
+      <li>A document showing your current directors and shareholders</li>
+      <li>Your import licence or permit, if your country requires one</li>
+      <li>Your bank name, account name and SWIFT code. We do not ask for your account number here.</li>
+    </ul>
+    <p class="ta-small">PDF, JPG or PNG, up to 8 MB each. A clear phone photo is fine.</p>
+    <h2 class="ta-h2" style="margin-top:28px">Why We Ask</h2>
+    <p class="ta-small">UK law requires us to check who we export to, where vehicles go and who pays. Your answers are used only for these checks, our bank's checks and your orders. See the <a href="privacy.html#trading-applications">privacy notice</a>.</p>
+    <p class="ta-small">Prefer paper? <a href="/docs/ucs-trading-application-form.pdf">Download the PDF form</a>, fill it in on screen and email it to sales@ukcarsource.com.</p>
+  </aside>
+
+  <div class="ta-main">
+    <noscript><p class="ta-alert">This form needs JavaScript. Please <a href="/docs/ucs-trading-application-form.pdf">download the PDF form</a> instead.</p></noscript>
+    <ol class="ta-steps" id="ta-steps" aria-label="Progress">
+      <li data-s="1">Company</li><li data-s="2">People</li><li data-s="3">Bank</li><li data-s="4">Shipping</li><li data-s="5">Documents</li><li data-s="6">Sign</li>
+    </ol>
+    <div class="ta-bar" aria-hidden="true"><span id="ta-bar"></span></div>
+    <p class="ta-stepname" id="ta-stepname"></p>
+
+    <form id="ta-form" novalidate autocomplete="on">
+      <input type="text" name="website_url" id="ta-hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="ta-hp">
+
+      <!-- STEP 1 -->
+      <fieldset class="ta-step" data-step="1">
+        <legend>Company details</legend>
+        <div class="ta-row"><label for="c-legal">Full legal company name</label><input id="c-legal" data-k="company.legal_name" required maxlength="200" autocomplete="organization"></div>
+        <div class="ta-row"><label for="c-trading">Trading name <em>if different</em></label><input id="c-trading" data-k="company.trading_name" maxlength="200"></div>
+        <div class="ta-2">
+          <div class="ta-row"><label for="c-country">Country of registration</label><select id="c-country" data-k="company.country" data-countries required></select></div>
+          <div class="ta-row"><label for="c-reg">Company registration number</label><input id="c-reg" data-k="company.reg_number" required maxlength="80"></div>
+        </div>
+        <div class="ta-row"><label for="c-addr">Registered address</label><textarea id="c-addr" data-k="company.reg_address" required maxlength="500" rows="3" autocomplete="street-address"></textarea></div>
+        <label class="ta-check"><input type="checkbox" data-k="company.trading_same" id="c-same" checked> We trade from the registered address</label>
+        <div class="ta-row" data-if="c-same:off"><label for="c-taddr">Trading address</label><textarea id="c-taddr" data-k="company.trading_address" maxlength="500" rows="3"></textarea></div>
+        <div class="ta-2">
+          <div class="ta-row"><label for="c-type">Type of business</label><select id="c-type" data-k="company.business_type" required><option value="">Choose</option><option>Car dealer</option><option>Importer / distributor</option><option>Fleet or rental company</option><option>Commercial vehicle dealer</option><option>Parts business</option><option>Other</option></select></div>
+          <div class="ta-row"><label for="c-years">Years trading <em>optional</em></label><input id="c-years" data-k="company.years_trading" maxlength="20" inputmode="numeric"></div>
+        </div>
+        <div class="ta-row" data-if="c-type:Other"><label for="c-other">What does the business do?</label><input id="c-other" data-k="company.business_other" maxlength="200"></div>
+        <div class="ta-row"><label for="c-web">Website <em>optional</em></label><input id="c-web" data-k="company.website" maxlength="200" inputmode="url" placeholder="www.example.com"></div>
+        <div class="ta-row"><label for="c-lic">Does your country need an import licence or permit for vehicles?</label><select id="c-lic" data-k="company.licence_needed" required><option value="">Choose</option><option value="yes">Yes</option><option value="no">No</option><option value="not sure">Not sure</option></select></div>
+        <div class="ta-row" data-if="c-lic:yes"><label for="c-licno">Import licence or permit number</label><input id="c-licno" data-k="company.licence_number" maxlength="100"></div>
+      </fieldset>
+
+      <!-- STEP 2 -->
+      <fieldset class="ta-step" data-step="2" hidden>
+        <legend>Directors, owners and main contact</legend>
+        <h3 class="ta-h3">Directors</h3>
+        <div class="ta-rep" id="rep-directors" data-list="directors" data-cols="name:Full name|position:Position|nationality:Nationality:country" data-max="10"></div>
+        <button type="button" class="ta-add" data-add="rep-directors">+ Add a director</button>
+
+        <h3 class="ta-h3">Owners of 25% or more</h3>
+        <p class="ta-small">People who own 25% or more of the company, directly or through other companies.</p>
+        <label class="ta-check"><input type="checkbox" data-k="no_owner_25" id="o-none"> No one owns 25% or more</label>
+        <div class="ta-row" data-if="o-none:on"><label for="o-why">Who controls the company? <em>for example, the board, or a parent company and who owns it</em></label><textarea id="o-why" data-k="no_owner_reason" maxlength="500" rows="2"></textarea></div>
+        <div data-if="o-none:off">
+          <div class="ta-rep" id="rep-owners" data-list="owners" data-cols="name:Full name|pct:% owned:pct|nationality:Nationality:country" data-max="10"></div>
+          <button type="button" class="ta-add" data-add="rep-owners">+ Add an owner</button>
+        </div>
+
+        <h3 class="ta-h3">Main contact</h3>
+        <label class="ta-check"><input type="checkbox" id="ct-dir"> The main contact is the first director above</label>
+        <div class="ta-2">
+          <div class="ta-row"><label for="ct-name">Name</label><input id="ct-name" data-k="contact.name" required maxlength="200" autocomplete="name"></div>
+          <div class="ta-row"><label for="ct-pos">Position</label><input id="ct-pos" data-k="contact.position" required maxlength="80" autocomplete="organization-title"></div>
+          <div class="ta-row"><label for="ct-email">Email</label><input id="ct-email" type="email" data-k="contact.email" required maxlength="254" autocomplete="email"></div>
+          <div class="ta-row"><label for="ct-phone">Phone / WhatsApp</label><input id="ct-phone" type="tel" data-k="contact.phone" required maxlength="40" autocomplete="tel" placeholder="+ country code"></div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 3 -->
+      <fieldset class="ta-step" data-step="3" hidden>
+        <legend>Bank and payment</legend>
+        <p class="ta-note">Payments must come from the company's own bank account. We don't need your account number now; we'll ask for it only if our bank needs it.</p>
+        <div class="ta-2">
+          <div class="ta-row"><label for="b-name">Bank name</label><input id="b-name" data-k="bank.bank_name" required maxlength="200"></div>
+          <div class="ta-row"><label for="b-country">Bank country</label><select id="b-country" data-k="bank.bank_country" data-countries required></select></div>
+        </div>
+        <div class="ta-row"><label for="b-acc">Account name <em>should match the company name</em></label><input id="b-acc" data-k="bank.account_name" required maxlength="200"></div>
+        <div class="ta-2">
+          <div class="ta-row"><label for="b-swift">SWIFT / BIC</label><input id="b-swift" data-k="bank.swift" required maxlength="11" pattern="[A-Za-z]{6}[A-Za-z0-9]{2}([A-Za-z0-9]{3})?" autocapitalize="characters" spellcheck="false" placeholder="8 or 11 characters"></div>
+          <div class="ta-row"><label for="b-pay">Usual payment method</label><select id="b-pay" data-k="bank.payment_method" required><option value="">Choose</option><option>Bank transfer</option><option>Letter of Credit</option><option>Both</option></select></div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 4 -->
+      <fieldset class="ta-step" data-step="4" hidden>
+        <legend>Shipping and end use</legend>
+        <div class="ta-row"><label for="s-countries">Which countries will the vehicles go to?</label><input id="s-countries" data-k="shipping.countries" required maxlength="300" placeholder="For example Sri Lanka"></div>
+        <div class="ta-row"><label for="s-ports">Usual port(s) <em>optional</em></label><input id="s-ports" data-k="shipping.ports" maxlength="300" placeholder="For example Colombo"></div>
+        <div class="ta-2">
+          <div class="ta-row"><label for="s-use">What are the vehicles for?</label><select id="s-use" data-k="shipping.end_use" required><option value="">Choose</option><option>Resale to customers in my country</option><option>Our own company use</option><option>Fleet or rental use</option><option>Other</option></select></div>
+          <div class="ta-row"><label for="s-vol">Roughly how many a year?</label><select id="s-vol" data-k="shipping.volume" required><option value="">Choose</option><option>1 to 5 vehicles a year</option><option>6 to 20 vehicles a year</option><option>21 to 50 vehicles a year</option><option>More than 50 vehicles a year</option></select></div>
+        </div>
+        <div class="ta-row" data-if="s-use:Other"><label for="s-useo">Please explain</label><input id="s-useo" data-k="shipping.end_use_other" maxlength="300"></div>
+        <label class="ta-check"><input type="checkbox" data-k="shipping.consignee_same" id="s-cons" checked> Vehicles are shipped to the company itself (the company is the consignee)</label>
+        <div class="ta-2" data-if="s-cons:off">
+          <div class="ta-row"><label for="s-cname">Consignee name</label><input id="s-cname" data-k="shipping.consignee_name" maxlength="200"></div>
+          <div class="ta-row"><label for="s-crel">Their relationship to the company</label><input id="s-crel" data-k="shipping.consignee_relation" maxlength="200" placeholder="For example clearing agent, sister company"></div>
+        </div>
+        <label class="ta-check"><input type="checkbox" data-k="shipping.other_payer" id="s-payer"> Another company or person may pay for some orders</label>
+        <div class="ta-row" data-if="s-payer:on"><label for="s-payerd">Who, and why?</label><textarea id="s-payerd" data-k="shipping.other_payer_details" maxlength="500" rows="2"></textarea></div>
+        <label class="ta-check"><input type="checkbox" data-k="shipping.re_export" id="s-rex"> Some vehicles may be sold on to another country</label>
+        <div class="ta-row" data-if="s-rex:on"><label for="s-rexd">Which countries?</label><textarea id="s-rexd" data-k="shipping.re_export_details" maxlength="500" rows="2"></textarea></div>
+      </fieldset>
+
+      <!-- STEP 5 -->
+      <fieldset class="ta-step" data-step="5" hidden>
+        <legend>Documents</legend>
+        <p class="ta-note">Upload a PDF, JPG or PNG, up to 8 MB each. Large photos are made smaller automatically before upload.</p>
+        <div id="ta-docs"></div>
+      </fieldset>
+
+      <!-- STEP 6 -->
+      <fieldset class="ta-step" data-step="6" hidden>
+        <legend>Check and sign</legend>
+        <div id="ta-review" class="ta-review"></div>
+        <h3 class="ta-h3">Declarations</h3>
+        <p class="ta-small">Please read and tick each statement. On behalf of the company, I confirm that:</p>
+        <div id="ta-decl"></div>
+        <label class="ta-check"><input type="checkbox" data-k="privacy_ack" required> I have read the <a href="privacy.html#trading-applications" target="_blank" rel="noopener">privacy notice</a> for trading applications, including that the names given will be checked against sanctions lists.</label>
+        <h3 class="ta-h3">Signature</h3>
+        <div class="ta-2">
+          <div class="ta-row"><label for="sg-name">Your full name</label><input id="sg-name" data-k="signer.name" required maxlength="200" autocomplete="name"></div>
+          <div class="ta-row"><label for="sg-pos">Your position</label><input id="sg-pos" data-k="signer.position" required maxlength="80" autocomplete="organization-title"></div>
+        </div>
+        <label class="ta-check"><input type="checkbox" data-k="signer.authorised" required> I am authorised to sign this application on behalf of the company. Typing my name above is my signature.</label>
+        <p class="ta-small">Date: <span id="ta-date"></span>. The time of submission is recorded by our system.</p>
+        <div id="ta-turnstile"></div>
+      </fieldset>
+
+      <div class="ta-alert" id="ta-alert" role="alert" hidden></div>
+      <div class="ta-nav">
+        <button type="button" class="btn-ghost ta-btn" id="ta-back">Back</button>
+        <button type="button" class="btn-orange ta-btn" id="ta-next">Continue</button>
+      </div>
+      <p class="ta-saved" id="ta-saved">Your answers are saved on this device as you go. On a shared computer, <button type="button" id="ta-clear" class="ta-link">clear the form</button> when you finish.</p>
+    </form>
+
+    <div id="ta-done" class="ta-done" hidden tabindex="-1">
+      <div class="section-label">Application Received</div>
+      <div class="divider"></div>
+      <h2 class="ta-h2">Thank you</h2>
+      <p>Your reference is <strong id="ta-ref" class="ta-refno"></strong>. Please keep it for your records.</p>
+      <p>We will now carry out our checks and contact you by email. If we need anything else, we will let you know.</p>
+      <p>Approval opens your trading account. Each order still has its own short checks before payment.</p>
+      <div class="cta-group" style="margin-top:18px"><a class="btn-orange" href="trade-dealer-supply.html">Back to Trade</a><a class="btn-ghost" href="https://wa.me/447831921254" target="_blank" rel="noopener">WhatsApp us</a></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="flogo">UK Car Source: Vehicle Sourcing Specialists</div>
+  <div class="f-ph">Call or WhatsApp <a href="tel:+447831921254">+44 7831 921254</a></div>
+  <div class="fcopy">&copy; 2026 UK Car Source. All rights reserved.</div>
+    <div class="flinks">
+    <a href="/">Home</a>
+    <a href="about.html">About</a>
+    <a href="arrivals.html">Arrivals</a>
+    <a href="sourcing.html">Sourcing</a>
+    <a href="export.html">Export</a>
+    <a href="asia-rhd-vehicle-export.html">Asia</a>
+    <a href="commercial-vehicle-export.html">Commercial</a>
+    <a href="trade-dealer-supply.html">Trade Supply</a>
+    <a href="trading-application.html">Trading Application</a>
+    <a href="caribbean-vehicle-export.html">Caribbean</a>
+    <a href="letter-of-credit-vehicle-export.html">Letter of Credit</a>
+    <a href="guides.html">Guides</a>
+    <a href="market-insights.html">Insights</a>
+    <a href="parts.html">Parts</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://g.page/r/CV1vQCliuSdzEBM/review" target="_blank" rel="noopener">Review Us on Google</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="#" onclick="ukcsCookieSettings();return false">Cookie settings</a>
+  </div>
+  <div style="display:flex;gap:16px;align-items:center">
+    <a href="https://www.instagram.com/ukcarsource" target="_blank" rel="noopener" aria-label="Instagram" style="color:#444;transition:color .2s;display:flex" onmouseover="this.style.color='#e07b20'" onmouseout="this.style.color='#444'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    <a href="https://www.facebook.com/ukcarsource" target="_blank" rel="noopener" aria-label="Facebook" style="color:#444;transition:color .2s;display:flex" onmouseover="this.style.color='#e07b20'" onmouseout="this.style.color='#444'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+    <a href="https://www.linkedin.com/company/ukcarsource/" target="_blank" rel="noopener" aria-label="LinkedIn" style="color:#444;transition:color .2s;display:flex" onmouseover="this.style.color='#e07b20'" onmouseout="this.style.color='#444'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+  </div>
+</footer>
+<a href="https://wa.me/447831921254?text=Hi%20UK%20Car%20Source%2C%20I%20have%20a%20question%20about%20the%20trading%20application." class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span class="wa-short">WhatsApp Us</span><span class="wa-long">WhatsApp us your wanted list</span></a>
+<script>
+(function(){
+  var nav=document.getElementById('main-nav');
+  if(nav){window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40)});}
+  var tog=document.getElementById('nav-toggle');
+  var links=document.getElementById('nav-links');
+  if(tog&&links){
+    tog.addEventListener('click',function(){links.classList.toggle('open');});
+    document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');});});
+  }
+})();
+</script>
+<script>(function(){document.querySelectorAll(".hx").forEach(function(h){var b=h.querySelector(".xt");if(!b)return;function s(o){if(o)document.querySelectorAll(".hx.o").forEach(function(x){if(x!==h){x.classList.remove("o");var y=x.querySelector(".xt");if(y)y.setAttribute("aria-expanded",false)}});h.classList.toggle("o",o);b.setAttribute("aria-expanded",o)}b.onclick=function(e){e.preventDefault();e.stopPropagation();h.classList.remove("c");s(!h.classList.contains("o"))};document.addEventListener("click",function(e){if(!h.contains(e.target))s(false)});h.addEventListener("keydown",function(e){if(e.key=="Escape"){s(false);h.classList.add("c");b.focus()}});h.addEventListener("mouseleave",function(){h.classList.remove("c")})})})();</script><script src="/js/trading-application.js?v=1" defer></script></body>
+</html>
