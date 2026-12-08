@@ -292,3 +292,6 @@ a.whatsapp-btn.whatsapp-btn.wa-second{bottom:92px!important}
 @media(max-width:600px){.sl-deals{gap:10px}.sl-deals figcaption{padding:8px 10px;font-size:.78rem;line-height:1.35}}
 /* brand-page heroes: keep text clear of the menu bar on short screens (phone landscape) */
 @media(min-width:769px){.page-hero .hero-content{padding-top:max(clamp(60px,8vh,100px),150px)!important}}
+/* Orange glow for the one action we want to stand out (Open a Trading Account) */
+.btn-glow{border-color:rgba(224,123,32,.85)!important;box-shadow:0 0 0 1px rgba(224,123,32,.35),0 0 18px rgba(224,123,32,.35),inset 0 0 12px rgba(224,123,32,.08)!important;transition:box-shadow .25s,border-color .25s,background .25s}
+.btn-glow:hover,.btn-glow:focus-visible{border-color:#e07b20!important;background:rgba(224,123,32,.1)!important;box-shadow:0 0 0 1px rgba(224,123,32,.6),0 0 28px rgba(224,123,32,.55),inset 0 0 14px rgba(224,123,32,.12)!important}
