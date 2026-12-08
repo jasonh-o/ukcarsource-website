@@ -6,7 +6,7 @@
   var LOCAL = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   var API = LOCAL ? 'http://localhost:8788' : 'https://ucs-apply.ucs-ops.workers.dev';
   var TURNSTILE_SITEKEY = '';                 // set once the Cloudflare Turnstile widget exists
-  var FORM_VERSION = 'TA-1.0 (Dec 2026)';     // must match the server
+  var FORM_VERSION = 'TA-1.1 (Dec 2026)';     // must match the server
   var STORE = 'ucs-trading-application-v1';
   var MAX = 8 * 1024 * 1024;
 
@@ -159,14 +159,15 @@
     var bad = [];
     $$('input,select,textarea', stepEl(n)).forEach(function (f) {
       if (f.disabled || f.type === 'file' || f.closest('[hidden]')) return;
-      var mustFill = f.required || (f.dataset.rep && f.dataset.rep === 'directors') || (f.dataset.rep === 'owners' && !state.v.no_owner_25);
+      var mustFill = f.required || (f.dataset.rep && f.dataset.rep === 'directors') || (f.dataset.rep === 'owners' && !state.v.no_owner_25 && !state.v['company.has_parent']);
       var empty = f.type === 'checkbox' ? !f.checked : !String(f.value).trim();
       var wrong = !empty && !f.checkValidity();
+      if (f.type === 'date' && !empty && (new Date(f.value) > new Date() || f.value < '1850-01-01')) wrong = true;
       if (f.dataset.f === 'pct' && !empty) { var p = parseFloat(String(f.value).replace('%', '')); if (!(p >= 25 && p <= 100)) wrong = true; }
       if ((mustFill && empty) || wrong) { f.classList.add('ta-bad'); bad.push(f); }
     });
     // Conditional fields that become required when shown.
-    $$('[data-if]:not([hidden]) [data-k]', stepEl(n)).forEach(function (f) { if (f.type !== 'checkbox' && !String(f.value).trim() && !/years|website|trading_name/.test(f.dataset.k)) { f.classList.add('ta-bad'); if (bad.indexOf(f) < 0) bad.push(f); } });
+    $$('[data-if]:not([hidden]) [data-k]', stepEl(n)).forEach(function (f) { if (f.type !== 'checkbox' && !String(f.value).trim() && !/years|website|trading_name|tax_number/.test(f.dataset.k)) { f.classList.add('ta-bad'); if (bad.indexOf(f) < 0) bad.push(f); } });
     if (n === 5) {
       var lic = state.v['company.licence_needed'] === 'yes';
       var miss = DOCS.filter(function (d) { return (d[2] === 'req' || (d[2] === 'lic' && lic)) && !state.uploads[d[0]]; });
@@ -198,8 +199,9 @@
     function sec(title, step, body) { return '<div class="ta-rv"><div class="ta-rv-h"><b>' + title + '</b><button type="button" class="ta-link" data-go="' + step + '">Edit</button></div><dl>' + body + '</dl></div>'; }
     var people = function (list, f) { return state.rep[list].filter(function (r) { return r.name; }).map(f).join('; '); };
     $('#ta-review').innerHTML =
-      sec('Company', 1, row('Name', v['company.legal_name']) + row('Country', v['company.country']) + row('Registration no.', v['company.reg_number']) + row('Business', v['company.business_type'] === 'Other' ? v['company.business_other'] : v['company.business_type'])) +
+      sec('Company', 1, row('Name', v['company.legal_name']) + row('Country', v['company.country']) + row('Registration no.', v['company.reg_number']) + row('Set up on', v['company.incorporated']) + row('Tax / VAT no.', v['company.tax_number']) + row('Business', v['company.business_type'] === 'Other' ? v['company.business_other'] : v['company.business_type'])) +
       sec('People', 2, row('Directors', people('directors', function (r) { return r.name + ' (' + (r.position || '') + ')'; })) +
+        row('Parent company', v['company.has_parent'] ? [v['company.parent_name'], v['company.parent_country']].filter(Boolean).join(', ') : '') +
         row('Owners 25%+', v.no_owner_25 ? 'None. ' + (v.no_owner_reason || '') : people('owners', function (r) { return r.name + ' ' + (r.pct || '') + '%'; })) +
         row('Main contact', [v['contact.name'], v['contact.email'], v['contact.phone']].filter(Boolean).join(', '))) +
       sec('Bank', 3, row('Bank', [v['bank.bank_name'], v['bank.bank_country']].filter(Boolean).join(', ')) + row('Account name', v['bank.account_name']) + row('SWIFT', v['bank.swift']) + row('Payment', v['bank.payment_method'])) +

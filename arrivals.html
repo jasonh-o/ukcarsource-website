@@ -38,7 +38,7 @@ p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:1
 .hero-sub{font-size:clamp(.9rem,1.2vw,1rem);font-weight:300;color:#ddd;max-width:min(520px,90vw);line-height:1.75;margin-bottom:10px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .btn-orange{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-size:clamp(.88rem,1.1vw,.96rem);font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:13px 32px;border-radius:3px;transition:background .2s,transform .15s}
 .btn-orange:hover{background:var(--orange-light);transform:translateY(-2px)}
-#arrivals-hero .hero-bg{background-image:url('images/arrivals-hero-cayenne.webp');background-position:center}
+#arrivals-hero .hero-bg{background-image:url('images/arrivals-hero-cayenne.webp');background-position:center}@media(max-width:768px){#arrivals-hero .hero-bg{background-image:url('images/arrivals-hero-cayenne-900.webp')}}
 #arrivals-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
 /* ARRIVALS PAGE */
 .arrivals-page{padding:clamp(64px,8vw,100px) 0;background:var(--dark2)}
@@ -112,7 +112,8 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 .lb-x{top:10px;right:14px}.lb-p{left:8px;top:50%;transform:translateY(-50%)}.lb-n{right:8px;top:50%;transform:translateY(-50%)}
 .lb-c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#8e8e8e;font-size:.8rem;letter-spacing:.12em}
 </style>
-<link rel="preload" as="image" href="images/arrivals-hero-cayenne.webp">
+<link rel="preload" as="image" href="images/arrivals-hero-cayenne-900.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/arrivals-hero-cayenne.webp" media="(min-width:769px)" fetchpriority="high">
 <meta property="og:title" content="Latest Vehicle Arrivals | Recent UK Car Source Deliveries">
 <meta property="og:description" content="Browse our latest arrivals: recently sourced and delivered premium vehicles for clients across the UK and international markets.">
 <meta property="og:image" content="https://www.ukcarsource.com/images/share/share-arrivals.jpg">
@@ -124,7 +125,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 {"@context":"https://schema.org","@type":"Organization","name":"UK Car Source","url":"https://www.ukcarsource.com","logo":"https://www.ukcarsource.com/images/logo.png","telephone":"+447831921254","email":"sales@ukcarsource.com","address":{"@type":"PostalAddress","addressCountry":"GB"},"sameAs":["https://www.ukcarsource.com"]}
 </script>
 <script src="/js/analytics.js" defer></script><script src="/js/subscribe.js" defer></script>
-<link rel="stylesheet" href="/css/premium.css?v=20261202f">
+<link rel="stylesheet" href="/css/premium.css?v=20261208a">
 <style>.hx{position:relative}.xt{display:inline-block;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px 2px 4px 5px;line-height:1}.xt::after{content:"";display:inline-block;width:5px;height:5px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:translateY(-3px) rotate(45deg)}
 .xm{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#0b0b0b;border:1px solid #2a2a2a;border-radius:4px;padding:20px 24px;gap:34px;box-shadow:0 14px 40px rgba(0,0,0,.7);z-index:1001}.hx::after{content:"";position:absolute;left:-30px;right:-30px;top:100%;height:14px;display:none}
 .xm b{display:block;font-family:'Barlow',sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#999;font-weight:600;margin-bottom:8px}.nav-links .xm a{display:block;border:0!important;padding:7px 0!important;font-size:.86rem!important;letter-spacing:.02em!important;text-transform:none!important;color:#eee!important}.nav-links .xm a:hover,.nav-links .xm a:focus{text-decoration:underline!important;text-underline-offset:4px}

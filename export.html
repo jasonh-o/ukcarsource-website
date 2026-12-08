@@ -64,7 +64,8 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 .whatsapp-text{white-space:nowrap}
 
 /* ── HERO SPECIFIC ── */
-#exports-hero .hero-bg{background-image:url('images/export-page-hero.webp');background-position:center}
+#exports-hero .hero-bg{background-image:url('images/export-page-hero.webp');background-position:center}@media(max-width:768px){/* ── HERO SPECIFIC ── */
+#exports-hero .hero-bg{background-image:url('images/export-page-hero-900.webp')}}
 #exports-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
 
 /* ── SOURCING LAYOUT ── */
@@ -140,7 +141,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 
 /* ── ENQUIRY CTA ── */
 #exports-cta{position:relative;min-height:60vh;display:flex;align-items:center;overflow:hidden}
-.cta-bg{position:absolute;inset:0;background-image:url('images/export-page-hero.webp');background-size:cover;background-position:center}
+.cta-bg{position:absolute;inset:0;background-image:url('images/export-page-hero.webp');background-size:cover;background-position:center}@media(max-width:768px){.cta-bg{background-image:url('images/export-page-hero-900.webp')}}
 .cta-overlay{position:absolute;inset:0;background:linear-gradient(110deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.75) 50%,rgba(0,0,0,.4) 100%)}
 .cta-content{position:relative;z-index:2;padding:clamp(60px,8vw,100px) clamp(22px,6vw,80px);max-width:min(700px,100%)}
 .cta-content h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;text-transform:uppercase;line-height:1.08;margin-bottom:16px}
@@ -234,7 +235,8 @@ main .sec>p.nt{margin:14px auto 0;max-width:1240px}.ocg{display:grid;grid-templa
 @media(max-width:900px){.sg{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.oc-p .oc-i{background-image:url('images/export-card-bentley-gt-tall.webp?v=2')!important}.oc{grid-template-columns:120px 1fr}.ocg,.sg{grid-template-columns:1fr;grid-auto-rows:auto}.rg-g{grid-template-columns:1fr 1fr}.rc{font-size:.8rem;padding:8px 9px}}
 </style>
-  <link rel="preload" as="image" href="images/export-page-hero.webp">
+  <link rel="preload" as="image" href="images/export-page-hero-900.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/export-page-hero.webp" media="(min-width:769px)" fetchpriority="high">
   <meta property="og:title" content="Export Cars from the UK: Sourced and Shipped | UK Car Source">
   <meta property="og:description" content="We export cars from the UK to dealers and private buyers: sourced to order, export paperwork prepared and shipped to your port. Letter of Credit or deposit.">
   <meta property="og:image" content="https://www.ukcarsource.com/images/export-page-hero-share.jpg">
@@ -255,7 +257,7 @@ main .sec>p.nt{margin:14px auto 0;max-width:1240px}.ocg{display:grid;grid-templa
 ]}]}
 </script>
 <script src="/js/analytics.js" defer></script><script src="/js/subscribe.js" defer></script>
-<link rel="stylesheet" href="/css/premium.css?v=20261202f">
+<link rel="stylesheet" href="/css/premium.css?v=20261208a">
 <style>.hx{position:relative}.xt{display:inline-block;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px 2px 4px 5px;line-height:1}.xt::after{content:"";display:inline-block;width:5px;height:5px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:translateY(-3px) rotate(45deg)}
 .xm{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#0b0b0b;border:1px solid #2a2a2a;border-radius:4px;padding:20px 24px;gap:34px;box-shadow:0 14px 40px rgba(0,0,0,.7);z-index:1001}.hx::after{content:"";position:absolute;left:-30px;right:-30px;top:100%;height:14px;display:none}
 .xm b{display:block;font-family:'Barlow',sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#999;font-weight:600;margin-bottom:8px}.nav-links .xm a{display:block;border:0!important;padding:7px 0!important;font-size:.86rem!important;letter-spacing:.02em!important;text-transform:none!important;color:#eee!important}.nav-links .xm a:hover,.nav-links .xm a:focus{text-decoration:underline!important;text-underline-offset:4px}

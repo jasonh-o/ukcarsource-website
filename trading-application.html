@@ -246,7 +246,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://www.ukcarsource.com/trading-application.html">
 <script src="/js/analytics.js" defer></script>
-<link rel="stylesheet" href="/css/premium.css?v=20261202f">
+<link rel="stylesheet" href="/css/premium.css?v=20261208a">
 <link rel="stylesheet" href="/css/trading-application.css?v=1">
 <style>.hx{position:relative}.xt{display:inline-block;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px 2px 4px 5px;line-height:1}.xt::after{content:"";display:inline-block;width:5px;height:5px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:translateY(-3px) rotate(45deg)}
 .xm{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#0b0b0b;border:1px solid #2a2a2a;border-radius:4px;padding:20px 24px;gap:34px;box-shadow:0 14px 40px rgba(0,0,0,.7);z-index:1001}.hx::after{content:"";position:absolute;left:-30px;right:-30px;top:100%;height:14px;display:none}
@@ -326,6 +326,10 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
           <div class="ta-row"><label for="c-country">Country of registration</label><select id="c-country" data-k="company.country" data-countries required></select></div>
           <div class="ta-row"><label for="c-reg">Company registration number</label><input id="c-reg" data-k="company.reg_number" required maxlength="80"></div>
         </div>
+        <div class="ta-2">
+          <div class="ta-row"><label for="c-date">Date the company was set up</label><input id="c-date" type="date" data-k="company.incorporated" required></div>
+          <div class="ta-row"><label for="c-tax">Tax or VAT number <em>if you have one</em></label><input id="c-tax" data-k="company.tax_number" maxlength="60"></div>
+        </div>
         <div class="ta-row"><label for="c-addr">Registered address</label><textarea id="c-addr" data-k="company.reg_address" required maxlength="500" rows="3" autocomplete="street-address"></textarea></div>
         <label class="ta-check"><input type="checkbox" data-k="company.trading_same" id="c-same" checked> We trade from the registered address</label>
         <div class="ta-row" data-if="c-same:off"><label for="c-taddr">Trading address</label><textarea id="c-taddr" data-k="company.trading_address" maxlength="500" rows="3"></textarea></div>
@@ -348,7 +352,13 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 
         <h3 class="ta-h3">Owners of 25% or more</h3>
         <p class="ta-small">People who own 25% or more of the company, directly or through other companies.</p>
-        <label class="ta-check"><input type="checkbox" data-k="no_owner_25" id="o-none"> No one owns 25% or more</label>
+        <label class="ta-check"><input type="checkbox" data-k="company.has_parent" id="o-parent"> Another company owns 25% or more of this company</label>
+        <div class="ta-2" data-if="o-parent:on">
+          <div class="ta-row"><label for="o-pname">Parent company name</label><input id="o-pname" data-k="company.parent_name" maxlength="200"></div>
+          <div class="ta-row"><label for="o-pcountry">Parent company country</label><select id="o-pcountry" data-k="company.parent_country" data-countries></select></div>
+        </div>
+        <p class="ta-small" data-if="o-parent:on">Below, list the people who own 25% or more through the parent company, if you know them.</p>
+        <label class="ta-check"><input type="checkbox" data-k="no_owner_25" id="o-none"> No person owns 25% or more</label>
         <div class="ta-row" data-if="o-none:on"><label for="o-why">Who controls the company? <em>for example, the board, or a parent company and who owns it</em></label><textarea id="o-why" data-k="no_owner_reason" maxlength="500" rows="2"></textarea></div>
         <div data-if="o-none:off">
           <div class="ta-rep" id="rep-owners" data-list="owners" data-cols="name:Full name|pct:% owned:pct|nationality:Nationality:country" data-max="10"></div>
@@ -492,5 +502,5 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
   }
 })();
 </script>
-<script>(function(){document.querySelectorAll(".hx").forEach(function(h){var b=h.querySelector(".xt");if(!b)return;function s(o){if(o)document.querySelectorAll(".hx.o").forEach(function(x){if(x!==h){x.classList.remove("o");var y=x.querySelector(".xt");if(y)y.setAttribute("aria-expanded",false)}});h.classList.toggle("o",o);b.setAttribute("aria-expanded",o)}b.onclick=function(e){e.preventDefault();e.stopPropagation();h.classList.remove("c");s(!h.classList.contains("o"))};document.addEventListener("click",function(e){if(!h.contains(e.target))s(false)});h.addEventListener("keydown",function(e){if(e.key=="Escape"){s(false);h.classList.add("c");b.focus()}});h.addEventListener("mouseleave",function(){h.classList.remove("c")})})})();</script><script src="/js/trading-application.js?v=1" defer></script></body>
+<script>(function(){document.querySelectorAll(".hx").forEach(function(h){var b=h.querySelector(".xt");if(!b)return;function s(o){if(o)document.querySelectorAll(".hx.o").forEach(function(x){if(x!==h){x.classList.remove("o");var y=x.querySelector(".xt");if(y)y.setAttribute("aria-expanded",false)}});h.classList.toggle("o",o);b.setAttribute("aria-expanded",o)}b.onclick=function(e){e.preventDefault();e.stopPropagation();h.classList.remove("c");s(!h.classList.contains("o"))};document.addEventListener("click",function(e){if(!h.contains(e.target))s(false)});h.addEventListener("keydown",function(e){if(e.key=="Escape"){s(false);h.classList.add("c");b.focus()}});h.addEventListener("mouseleave",function(){h.classList.remove("c")})})})();</script><script src="/js/trading-application.js?v=2" defer></script></body>
 </html>
