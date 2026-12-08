@@ -47,7 +47,7 @@ a[style*="color:var(--orange)"]{color:var(--ivory)!important;text-decoration:und
 }
 
 /* Cookie banner: drop the orange stripe */
-#ukcs-consent{border-top-color:rgba(255,255,255,.2)!important}
+#ukcs-consent{background:#1a1a1a!important;border:1px solid rgba(224,123,32,.85)!important;border-top:1px solid rgba(224,123,32,.85)!important;box-shadow:0 0 0 1px rgba(224,123,32,.3),0 0 22px rgba(224,123,32,.35),0 14px 40px rgba(0,0,0,.75)!important;color:#eee!important;animation:ukcsIn .45s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes ukcsIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){#ukcs-consent{animation:none}}@media(min-width:769px){#ukcs-consent{max-width:600px!important;padding:18px 22px!important;font-size:.92rem!important}}
 #ukcs-consent .y{background:var(--ivory)!important;color:#0a0a0a!important;border-color:var(--ivory)!important}
 
 /* Master switch: the site's orange accent becomes soft ivory everywhere it was used */
