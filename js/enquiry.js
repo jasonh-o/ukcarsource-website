@@ -36,9 +36,10 @@
     }
     return (form._guard = {
       warm: function () { ready().catch(function () {}); },
-      get: function () {
+      get: function (onWait) {
         return ready().then(function () {
-          return token || new Promise(function (ok, bad) { var w = { ok: ok, bad: bad }; w.t = setTimeout(function () { waiting = waiting.filter(function (x) { return x !== w; }); bad(); }, 60000); waiting.push(w); });
+          if (!token && onWait) onWait();
+          return token || new Promise(function (ok, bad) { var w = { ok: ok, bad: bad }; w.t = setTimeout(function () { waiting = waiting.filter(function (x) { return x !== w; }); bad(); }, 180000); waiting.push(w); });
         });
       },
       used: function () { token = ''; if (id !== undefined) window.turnstile.reset(id); }
@@ -76,7 +77,8 @@
       btn.disabled = true; btn.textContent = 'Sending…';
       var m = f.querySelector('.eq-msg'); if (m) m.hidden = true;
       function stop(text) { busy = false; btn.disabled = false; btn.innerHTML = label; say(f, text); }
-      g.get().then(function (token) {
+      g.get(function () { btn.textContent = 'Tick the box above'; }).then(function (token) {
+        btn.textContent = 'Sending…';
         return post('/enquiry', { data: data, token: token, website: hp, page: location.pathname }).then(function (r) {
           if (r && r.ok) { try { sessionStorage.setItem('ukcs_ref', r.ref); } catch (x) {} location.href = '/thank-you.html'; return; }
           g.used(); stop((r && r.error) || 'Your enquiry was not sent. Please try again.');
