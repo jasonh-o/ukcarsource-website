@@ -5,7 +5,7 @@
   'use strict';
   var LOCAL = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   var API = LOCAL ? 'http://localhost:8788' : 'https://ucs-apply.ucs-ops.workers.dev';
-  var TURNSTILE_SITEKEY = '';                 // set once the Cloudflare Turnstile widget exists
+  var TURNSTILE_SITEKEY = LOCAL ? '1x00000000000000000000AA' : 'TURNSTILE_SITE_KEY';   // public key; the secret stays on the server
   var FORM_VERSION = 'TA-1.1 (Dec 2026)';     // must match the server
   var STORE = 'ucs-trading-application-v1';
   var MAX = 8 * 1024 * 1024;
@@ -245,11 +245,11 @@
   }
 
   // ---------- Bot check (only once Turnstile is set up) ----------
-  var tsToken = '';
+  var tsToken = '', tsId;
   function turnstile() {
-    if (!TURNSTILE_SITEKEY || window.__tsLoaded) return;
+    if (!TURNSTILE_SITEKEY || /^TURNSTILE_/.test(TURNSTILE_SITEKEY) || window.__tsLoaded) return;
     window.__tsLoaded = true;
-    window.onTs = function () { window.turnstile.render('#ta-turnstile', { sitekey: TURNSTILE_SITEKEY, callback: function (t) { tsToken = t; } }); };
+    window.onTs = function () { tsId = window.turnstile.render('#ta-turnstile', { sitekey: TURNSTILE_SITEKEY, action: 'apply', theme: 'dark', callback: function (t) { tsToken = t; }, 'expired-callback': function () { tsToken = ''; window.turnstile.reset(tsId); } }); };
     var s = document.createElement('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTs&render=explicit'; s.async = true; document.head.appendChild(s);
   }
 
@@ -279,6 +279,7 @@
           if (window.gtag) window.gtag('event', 'trading_application_sent');
           return;
         }
+        tsToken = ''; if (window.turnstile && tsId !== undefined) window.turnstile.reset(tsId);     // each check works once
         btn.disabled = false; btn.textContent = 'Send application';
         alertBox((r.error || 'Something went wrong. Your answers are still here: please try again.') + (r.errors ? '\n• ' + r.errors.join('\n• ') : ''));
       })

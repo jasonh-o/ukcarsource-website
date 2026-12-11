@@ -2,12 +2,9 @@
    - Quiet footer sign-up on every page with a footer.
    - "Get Offered Cars First" invitation under the shipped cars on arrivals.
    - One small pop-up only on trade pages (trade supply, Thailand, Indonesia, Sri Lanka, Singapore).
-   Sign-ups go to Brevo (double opt-in): trade pages -> Trade list, all other pages -> Private list. */
+   Sign-ups go through our own protected service (human check, limits) and then to Brevo (double opt-in):
+   trade pages -> Trade list, all other pages -> Private list. */
 (function () {
-  var BREVO = {
-    trade: 'https://6e758dd8.sibforms.com/serve/MUIFAA5r9pF_M70HAJBLFNVuQDxFO7WsiSp5wLnjhowtNhW8yr0ZCwKMJvHVteCpAVBTK3iGpDJMzq7iOWxEsC-GPz4WkY90ttT3Yq6cwn3jQMyyQN1SmbqeyWQvUuJ173Tz273F8Ys7-fjdOmx-lL80A1LQGYOJMXO6y3JaihGZ9njYfrH7bCHnNfmMbw4--BomTr68ByS9A9JDmA==',
-    private: 'https://6e758dd8.sibforms.com/serve/MUIFAE5B5ftmiEJVeMMBeUkvZ0jvhBeIs2xy_OS_W59dkzqADWEjf8G5jkn8SOvkE5hjVsd-G6vVyXYHfZIns8aemirg2sGqP-GqMmtinM10DnglZx4WPi7vqQJNBdjcaqg_YJnUugWoeWwGt56RViTzN7rmpUgQL-NRSllU-HGCAsLEftN6xqdwhD8_z5PqH1dehmPGU4DNT0PVmw=='
-  };
   var KEY = 'ukcs_sub';            // 'joined' or a dismiss timestamp
   var DAYS = 30;
   var page = location.pathname.replace(/^.*\//, '').replace(/\.html$/, '') || 'index';
@@ -17,7 +14,6 @@
     return m ? m[1] : '';
   })();
   var TRADE = POPUP_PAGES.test(page);
-  var ENDPOINT = TRADE ? BREVO.trade : BREVO.private;
 
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -56,27 +52,32 @@
 
   var legal = '<p class="sb-legal">Occasional emails, no more than twice a month. Unsubscribe any time. <a href="privacy.html">Privacy</a></p>';
   function form(where) {
-    return '<form class="sb-form" data-where="' + where + '" action="' + ENDPOINT + '" method="POST">' +
+    return '<form class="sb-form" data-where="' + where + '">' +
       '<input type="email" name="email" placeholder="Email address" required autocomplete="email" aria-label="Email address">' +
       '<input type="text" name="email_address_check" class="sb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button type="submit">Join</button></form>';
   }
 
+  /* The human check lives in enquiry.js; most pages only fetch it when someone taps the sign-up box. */
+  var lib;
+  function guard(f, at) {
+    lib = lib || (window.ukcsGuard ? Promise.resolve() : new Promise(function (ok, bad) {
+      var s = document.createElement('script'); s.src = '/js/enquiry.js'; s.onload = ok; s.onerror = function () { lib = null; bad(); }; document.head.appendChild(s);
+    }));
+    return lib.then(function () { return window.ukcsGuard.guard(f, 'subscribe', at); });
+  }
+
   function wire(root, after) {
     var f = root.querySelector('form');
+    var check = document.createElement('div'); check.style.cssText = 'flex-basis:100%'; f.appendChild(check); f.style.flexWrap = 'wrap';
+    f.addEventListener('focusin', function () { guard(f, check).then(function (g) { g.warm(); }, function () {}); }, { once: true });
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       if (f.email_address_check.value) return;
-      var btn = f.querySelector('button');
+      var btn = f.querySelector('button'), g;
       btn.disabled = true;
-      var data = new FormData();
-      data.append('EMAIL', f.email.value);
-      data.append('email_address_check', '');
-      data.append('locale', 'en');
-      data.append('html_type', 'simple');
-      fetch(ENDPOINT + '?isAjax=1', { method: 'POST', body: data })
-        .then(function (r) { return r.json(); })
-        .then(function (j) { if (!j || !j.success) throw 0; })
+      guard(f, check).then(function (x) { g = x; return g.get(); }).then(function (token) { return window.ukcsGuard.post('/subscribe', { email: f.email.value, list: TRADE ? 'trade' : 'private', token: token, website: f.email_address_check.value }); })
+        .then(function (j) { if (!j || !j.ok) throw 0; })
         .then(function () {
           set(KEY, 'joined');
           f.outerHTML = '<p class="sb-done">Thank you. Please check your inbox and tap the link to confirm.</p>';
@@ -84,6 +85,7 @@
           if (after) setTimeout(after, 3500);
         })
         .catch(function () {
+          if (g) g.used();
           btn.disabled = false;
           btn.textContent = 'Try again';
         });

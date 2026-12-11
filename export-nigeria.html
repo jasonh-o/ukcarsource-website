@@ -302,7 +302,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
     <div class="country-sidebar">
       <div class="sidebar-card" id="country-enquiry">
         <h3>Export Enquiry: Nigeria</h3>
-        <form action="https://formspree.io/f/xwvzvndp" method="POST">
+        <form action="https://ucs-enquiry.ucs-ops.workers.dev/enquiry" method="POST">
           <div class="sei"><label for="ce-name" style="display:block;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--orange,#e07b20);margin-bottom:5px">Your Name</label><input type="text" id="ce-name" name="name" placeholder="Full name" autocomplete="name" required></div>
           <div class="sei"><label for="ce-email" style="display:block;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--orange,#e07b20);margin-bottom:5px">Email</label><input type="email" id="ce-email" name="email" placeholder="your@email.com" autocomplete="email" required></div>
           <div class="sei"><label for="ce-phone" style="display:block;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--orange,#e07b20);margin-bottom:5px">Phone / WhatsApp</label><input type="tel" id="ce-phone" name="phone" placeholder="Include country code" autocomplete="tel"></div>
@@ -417,5 +417,6 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 </script>
 
 <script>(function(){document.querySelectorAll(".hx").forEach(function(h){var b=h.querySelector(".xt");if(!b)return;function s(o){if(o)document.querySelectorAll(".hx.o").forEach(function(x){if(x!==h){x.classList.remove("o");var y=x.querySelector(".xt");if(y)y.setAttribute("aria-expanded",false)}});h.classList.toggle("o",o);b.setAttribute("aria-expanded",o)}b.onclick=function(e){e.preventDefault();e.stopPropagation();h.classList.remove("c");s(!h.classList.contains("o"))};document.addEventListener("click",function(e){if(!h.contains(e.target))s(false)});h.addEventListener("keydown",function(e){if(e.key=="Escape"){s(false);h.classList.add("c");b.focus()}});h.addEventListener("mouseleave",function(){h.classList.remove("c")})})})();</script><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "179fddc3040e4bc2a9ff46bf624b187c"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/js/enquiry.js" defer></script>
 </body>
 </html>
