@@ -5,7 +5,7 @@
   'use strict';
   var LOCAL = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   var API = LOCAL ? 'http://localhost:8788' : 'https://ucs-apply.ucs-ops.workers.dev';
-  var TURNSTILE_SITEKEY = LOCAL ? '1x00000000000000000000AA' : 'TURNSTILE_SITE_KEY';   // public key; the secret stays on the server
+  var TURNSTILE_SITEKEY = LOCAL ? '1x00000000000000000000AA' : '0x4AAAAAAGrPKMy7O1VGWgPa';   // public key; the secret stays on the server
   var FORM_VERSION = 'TA-1.1 (Dec 2026)';     // must match the server
   var STORE = 'ucs-trading-application-v1';
   var MAX = 8 * 1024 * 1024;

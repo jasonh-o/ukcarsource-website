@@ -4,7 +4,7 @@
 (function () {
   var LOCAL = location.hostname === 'localhost';
   var API = LOCAL ? 'http://localhost:8789' : 'https://ucs-enquiry.ucs-ops.workers.dev';
-  var SITEKEY = LOCAL ? '1x00000000000000000000AA' : 'TURNSTILE_SITE_KEY';
+  var SITEKEY = LOCAL ? '1x00000000000000000000AA' : '0x4AAAAAAGrPKMy7O1VGWgPa';
   var loading;
 
   var READY = !/^TURNSTILE_/.test(SITEKEY);      // until the site key is in, say so at once rather than wait
