@@ -328,7 +328,7 @@
   </url>
   <url>
     <loc>https://www.ukcarsource.com/export-mauritius.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -666,6 +666,12 @@
   </url>
   <url>
     <loc>https://www.ukcarsource.com/guide-import-car-uae.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ukcarsource.com/guide-import-car-mauritius.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
