@@ -4,7 +4,7 @@
   <!-- Core pages — highest priority -->
   <url>
     <loc>https://www.ukcarsource.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -316,7 +316,7 @@
   <!-- Export destination pages — Pacific / Other -->
   <url>
     <loc>https://www.ukcarsource.com/export-new-zealand.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -353,7 +353,7 @@
 
   <url>
     <loc>https://www.ukcarsource.com/guides.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -637,6 +637,12 @@
   <url>
     <loc>https://www.ukcarsource.com/guide-hybrid-electric-rhd-export.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ukcarsource.com/guide-import-car-new-zealand.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
