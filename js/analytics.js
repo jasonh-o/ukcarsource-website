@@ -79,7 +79,7 @@
     var css = document.createElement('style');
     css.textContent =
       '#ukcs-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2000;max-width:560px;margin:0 auto;background:#f4f1ea;color:#111;border:1px solid #fff;border-top:4px solid #e07b20;border-radius:6px;padding:16px 18px;font-family:Barlow,Arial,sans-serif;font-size:.86rem;line-height:1.5;box-shadow:0 0 0 1px rgba(0,0,0,.4),0 12px 40px rgba(0,0,0,.75)}' +
-      '#ukcs-consent p{margin:0 0 12px}#ukcs-consent .b{display:flex;gap:10px;flex-wrap:wrap}' +
+      '#ukcs-consent p{margin:0 0 12px;text-wrap:balance}#ukcs-consent p span{text-wrap:balance}#ukcs-consent .b{display:flex;gap:10px;flex-wrap:wrap}' +
       '#ukcs-consent button{font-family:inherit;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;padding:10px 18px;border-radius:3px;cursor:pointer;border:1px solid #e07b20}' +
       // Accept and Decline are the same size, both clearly buttons: refusing must be as easy as accepting (ICO guidance)
       '#ukcs-consent button.y,#ukcs-consent button.n{background:#0a0a0a!important;color:#fff!important;border-color:#0a0a0a!important;min-width:130px;min-height:44px}' +
@@ -88,13 +88,17 @@
       '#ukcs-consent .s{display:none}' +
       '@media(max-width:768px){#ukcs-consent{left:10px;right:10px;bottom:calc(80px + env(safe-area-inset-bottom,0px));padding:14px 16px 16px;font-size:1rem;line-height:1.45}' +
         '#ukcs-consent .l{display:none}#ukcs-consent .s{display:inline}' +
-        '#ukcs-consent .b{flex-wrap:nowrap}#ukcs-consent button.y,#ukcs-consent button.n{flex:1 1 0;min-width:0;min-height:48px;font-size:.9rem}}';
+        '#ukcs-consent .b{flex-wrap:nowrap}#ukcs-consent button.y,#ukcs-consent button.n{flex:1 1 0;min-width:0;min-height:48px;font-size:.9rem}}' +
+      // Desktop: one slim bar, text on the left and buttons on the right, clear of the WhatsApp button
+      '@media(min-width:769px){html #ukcs-consent{left:96px;right:96px;bottom:24px;max-width:860px!important;display:flex;align-items:center;gap:28px;padding:16px 18px 16px 26px!important;border-radius:12px;border:1px solid rgba(224,123,32,.55)!important;box-shadow:0 14px 40px rgba(0,0,0,.6)!important;font-size:.95rem!important;line-height:1.45}' +
+        'html #ukcs-consent p{margin:0;flex:1 1 auto;font-size:inherit;line-height:inherit}#ukcs-consent .t{display:block}#ukcs-consent .l b{display:block;font-size:1.08rem;font-weight:700;color:#111}' +
+        'html #ukcs-consent .b{flex:0 0 auto;flex-wrap:nowrap}html #ukcs-consent .b button.y,html #ukcs-consent .b button.n{min-width:124px;min-height:48px;padding:10px 20px;border-radius:6px;font-size:.9rem}}';
     document.head.appendChild(css);
     var d = document.createElement('div');
     d.id = 'ukcs-consent';
     d.setAttribute('role', 'dialog');
     d.setAttribute('aria-label', 'Cookie consent');
-    d.innerHTML = '<p><span class="l">We use cookies to understand how visitors use our website (Google Analytics). No advertising cookies. Is that OK?</span><span class="s">We use analytics cookies only, no advertising. Is that OK?</span></p>' +
+    d.innerHTML = '<p><span class="l"><b>Are analytics cookies OK?</b><span class="t">Google Analytics shows us how visitors use our website. No advertising cookies.</span></span><span class="s">We use analytics cookies only, no advertising. Is that OK?</span></p>' +
       '<div class="b"><button class="y" type="button">Accept</button><button class="n" type="button">Decline</button></div>';
     document.body.appendChild(d);
     d.querySelector('.y').onclick = function () { store('granted'); d.remove(); loadGA(); };
