@@ -47,7 +47,7 @@ p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:1
 #about-hero .hero-bg{background-image:url('images/about-page-hero.webp');background-position:center 40%}@media(max-width:768px){/* ABOUT SPECIFIC */
 #about-hero .hero-bg{background-image:url('images/about-page-hero-900.webp')}}
 #about-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
-.about-body{max-width:var(--max);margin:0 auto;padding:clamp(64px,8vw,96px) clamp(22px,6vw,80px)}
+.about-body{max-width:calc(var(--max) + 2*clamp(22px,6vw,80px));margin:0 auto;padding:clamp(64px,8vw,96px) clamp(22px,6vw,80px)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,80px);align-items:start}
 .about-img{overflow:hidden;border-radius:3px}
 .about-img img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.88)}
@@ -275,7 +275,8 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 @media(max-width:1000px){.nav-links{max-height:calc(100vh - 70px);overflow-y:auto}.hx{display:flex;flex-wrap:wrap;align-items:center}.hx>a{flex:1}.xt{padding:14px 26px}.hx.o .xt::after{transform:translateY(1px) rotate(225deg)}.xm{position:static;transform:none;width:100%;border:0;border-radius:0;box-shadow:none;padding:4px 24px 14px 36px;gap:0;background:#111}.hx.o .xm{display:block}.xm b{margin:12px 0 2px}}
 </style><style>.nav-links>li.hx{white-space:nowrap}#enquiry{scroll-margin-top:110px}
 @media(min-width:1001px){.nav-links{gap:clamp(14px,2.1vw,30px)}.nav-links>li>a{font-size:clamp(.7rem,.86vw,.8rem)}#m-gu,#m-ab{left:auto;right:-20px;transform:none}}
-@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style></head>
+@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style><style>@media(max-width:1000px){.about-strip br{display:none}.about-strip .trust-label{text-wrap:balance}}@media(max-width:768px){.values-section{padding-left:16px!important;padding-right:16px!important}}</style>
+</head>
 <body>
 <nav id="main-nav">
   <a href="/" class="logo-wrap">
@@ -326,10 +327,10 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
   </div>
 
   <div class="trust-strip trust-icons about-strip">
-  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg><span class="trust-label">Experience in<br>11 Countries</span></div>
-  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span class="trust-label">Founder’s 15+ Years<br>in the UK Car Trade</span></div>
-  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4.5l9 5M5 10.5v7M9.5 10.5v7M14.5 10.5v7M19 10.5v7M3 20h18"/></svg><span class="trust-label">Letter of Credit<br>or Bank Transfer</span></div>
-  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5v-3l2-4.5h11l3.5 4.5H21v3"/><path d="M3 16.5h18"/><circle cx="7.5" cy="17" r="1.7"/><circle cx="16.5" cy="17" r="1.7"/></svg><span class="trust-label">New, Used, Commercial<br>&amp; Motorbikes</span></div>
+  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg><span class="trust-label">Experience in <br>11 Countries</span></div>
+  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span class="trust-label">Founder’s 15+ Years <br>in the UK Car Trade</span></div>
+  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4.5l9 5M5 10.5v7M9.5 10.5v7M14.5 10.5v7M19 10.5v7M3 20h18"/></svg><span class="trust-label">Letter of Credit <br>or Bank Transfer</span></div>
+  <div class="trust-item"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#e07b20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5v-3l2-4.5h11l3.5 4.5H21v3"/><path d="M3 16.5h18"/><circle cx="7.5" cy="17" r="1.7"/><circle cx="16.5" cy="17" r="1.7"/></svg><span class="trust-label">New, Used, Commercial <br>&amp; Motorbikes</span></div>
 </div>
 </div>
 

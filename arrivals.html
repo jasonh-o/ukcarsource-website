@@ -42,7 +42,7 @@ p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:1
 #arrivals-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
 /* ARRIVALS PAGE */
 .arrivals-page{padding:clamp(64px,8vw,100px) 0;background:var(--dark2)}
-.arrivals-inner{max-width:var(--max);margin:0 auto;padding:0 clamp(22px,6vw,80px)}
+.arrivals-inner{max-width:calc(var(--max) + 2*clamp(22px,6vw,80px));margin:0 auto;padding:0 clamp(22px,6vw,80px)}
 .gallery-hero-img{width:100%;height:auto;display:block;margin-bottom:10px;object-fit:cover}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .gi{overflow:hidden;border-radius:2px;aspect-ratio:4/3}
@@ -166,7 +166,14 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 </style>
 <style>.nav-links>li.hx{white-space:nowrap}#enquiry{scroll-margin-top:110px}
 @media(min-width:1001px){.nav-links{gap:clamp(14px,2.1vw,30px)}.nav-links>li>a{font-size:clamp(.7rem,.86vw,.8rem)}#m-gu,#m-ab{left:auto;right:-20px;transform:none}}
-@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style></head>
+@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style><style>
+/* Same left and right edges in every section, and the same heading gaps */
+.done-in{max-width:var(--max)}
+.done-in>.section-label{margin-bottom:0}.done-in>.divider{margin:-4px 0 4px}.done-in>.section-title{margin-bottom:-2px}
+@media(min-width:769px){.done{padding:clamp(64px,7vw,96px) clamp(22px,6vw,80px) clamp(28px,4vw,48px)}}
+@media(max-width:768px){.arrivals-inner{padding-left:16px!important;padding-right:16px!important}.arrivals-page{padding-top:64px!important}.vehicle-cats{padding-left:16px!important;padding-right:16px!important}}
+</style>
+</head>
 <body>
 <nav id="main-nav">
   <a href="/" class="logo-wrap">
