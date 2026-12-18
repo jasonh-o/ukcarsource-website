@@ -47,8 +47,8 @@ a[style*="color:var(--orange)"]{color:var(--ivory)!important;text-decoration:und
 }
 
 /* Cookie banner: drop the orange stripe */
-#ukcs-consent{background:#1a1a1a!important;border:1px solid rgba(224,123,32,.85)!important;border-top:1px solid rgba(224,123,32,.85)!important;box-shadow:0 0 0 1px rgba(224,123,32,.3),0 0 22px rgba(224,123,32,.35),0 14px 40px rgba(0,0,0,.75)!important;color:#eee!important;animation:ukcsIn .45s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes ukcsIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){#ukcs-consent{animation:none}}@media(min-width:769px){#ukcs-consent{max-width:600px!important;padding:18px 22px!important;font-size:.92rem!important}}
-#ukcs-consent .y{background:var(--ivory)!important;color:#0a0a0a!important;border-color:var(--ivory)!important}
+#ukcs-consent{background:#f4f1ea!important;border:1px solid rgba(224,123,32,.85)!important;border-top:1px solid rgba(224,123,32,.85)!important;box-shadow:0 0 0 1px rgba(224,123,32,.3),0 0 22px rgba(224,123,32,.35),0 14px 40px rgba(0,0,0,.75)!important;color:#111!important;animation:ukcsIn .45s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes ukcsIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){#ukcs-consent{animation:none}}@media(min-width:769px){#ukcs-consent{max-width:600px!important;padding:18px 22px!important;font-size:.92rem!important}}
+#ukcs-consent .b button.y{background:#0a0a0a!important;color:#fff!important;border-color:#0a0a0a!important}#ukcs-consent .b button.y:hover{background:#333!important}#ukcs-consent .b button.n{background:#fff!important;color:#0a0a0a!important;border-color:#0a0a0a!important}#ukcs-consent .b button.n:hover{background:#e9e4da!important}
 
 /* Master switch: the site's orange accent becomes soft ivory everywhere it was used */
 :root{--orange:#e9e4da;--orange-light:#ffffff}
@@ -295,3 +295,7 @@ a.whatsapp-btn.whatsapp-btn.wa-second{bottom:92px!important}
 /* Orange glow for the one action we want to stand out (Open a Trading Account) */
 .btn-glow{border-color:rgba(224,123,32,.85)!important;box-shadow:0 0 0 1px rgba(224,123,32,.35),0 0 18px rgba(224,123,32,.35),inset 0 0 12px rgba(224,123,32,.08)!important;transition:box-shadow .25s,border-color .25s,background .25s}
 .btn-glow:hover,.btn-glow:focus-visible{border-color:#e07b20!important;background:rgba(224,123,32,.1)!important;box-shadow:0 0 0 1px rgba(224,123,32,.6),0 0 28px rgba(224,123,32,.55),inset 0 0 14px rgba(224,123,32,.12)!important}
+/* Header never see-through: solid once scrolled, and always solid on phones so page text can't show behind it */
+nav.scrolled{background:#000!important}
+@media(max-width:768px){nav{background:#000!important;transition:none!important}}
+@media(max-width:768px){.country-hero-content{padding-top:max(clamp(60px,8vh,100px),115px)!important}}

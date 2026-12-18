@@ -78,13 +78,13 @@
   function banner() {
     var css = document.createElement('style');
     css.textContent =
-      '#ukcs-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2000;max-width:560px;margin:0 auto;background:#141414;color:#ddd;border:1px solid #2a2a2a;border-top:3px solid #e07b20;border-radius:6px;padding:16px 18px;font-family:Barlow,Arial,sans-serif;font-size:.86rem;line-height:1.5;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
+      '#ukcs-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2000;max-width:560px;margin:0 auto;background:#f4f1ea;color:#111;border:1px solid #fff;border-top:4px solid #e07b20;border-radius:6px;padding:16px 18px;font-family:Barlow,Arial,sans-serif;font-size:.86rem;line-height:1.5;box-shadow:0 0 0 1px rgba(0,0,0,.4),0 12px 40px rgba(0,0,0,.75)}' +
       '#ukcs-consent p{margin:0 0 12px}#ukcs-consent .b{display:flex;gap:10px;flex-wrap:wrap}' +
       '#ukcs-consent button{font-family:inherit;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;padding:10px 18px;border-radius:3px;cursor:pointer;border:1px solid #e07b20}' +
       // Accept and Decline are the same size, both clearly buttons: refusing must be as easy as accepting (ICO guidance)
-      '#ukcs-consent button.y,#ukcs-consent button.n{background:#e9e4da!important;color:#0a0a0a!important;border-color:#e9e4da!important;min-width:130px;min-height:44px}' +
-      '#ukcs-consent button.n{background:#0a0a0a!important;color:#fff!important}#ukcs-consent button.n:hover{background:#2a2a2a!important}' +
-      '#ukcs-consent button.y:hover{background:#fff!important}#ukcs-consent button:focus-visible{outline:2px solid #fff;outline-offset:2px}' +
+      '#ukcs-consent button.y,#ukcs-consent button.n{background:#0a0a0a!important;color:#fff!important;border-color:#0a0a0a!important;min-width:130px;min-height:44px}' +
+      '#ukcs-consent button.n{background:#fff!important;color:#0a0a0a!important}#ukcs-consent button.n:hover{background:#e9e4da!important}' +
+      '#ukcs-consent button.y:hover{background:#333!important}#ukcs-consent button:focus-visible{outline:2px solid #e07b20;outline-offset:2px}' +
       '#ukcs-consent .s{display:none}' +
       '@media(max-width:768px){#ukcs-consent{left:10px;right:10px;bottom:calc(80px + env(safe-area-inset-bottom,0px));padding:14px 16px 16px;font-size:1rem;line-height:1.45}' +
         '#ukcs-consent .l{display:none}#ukcs-consent .s{display:inline}' +
