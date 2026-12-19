@@ -133,7 +133,20 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 @media(max-width:1000px){.nav-links{max-height:calc(100vh - 70px);overflow-y:auto}.hx{display:flex;flex-wrap:wrap;align-items:center}.hx>a{flex:1}.xt{padding:14px 26px}.hx.o .xt::after{transform:translateY(1px) rotate(225deg)}.xm{position:static;transform:none;width:100%;border:0;border-radius:0;box-shadow:none;padding:4px 24px 14px 36px;gap:0;background:#111}.hx.o .xm{display:block}.xm b{margin:12px 0 2px}}
 </style><style>.nav-links>li.hx{white-space:nowrap}#enquiry{scroll-margin-top:110px}
 @media(min-width:1001px){.nav-links{gap:clamp(14px,2.1vw,30px)}.nav-links>li>a{font-size:clamp(.7rem,.86vw,.8rem)}#m-gu,#m-ab{left:auto;right:-20px;transform:none}}
-@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style></head>
+@media(max-width:1000px){.nav-toggle{min-width:48px;min-height:48px;align-items:center;justify-content:center;margin-right:-10px}.nav-links .xm a{padding:11px 0!important}.nav-links>li>a{padding-top:15px;padding-bottom:15px}.xt{min-width:60px;min-height:48px}}</style><style>
+/* Phones: photos swipe sideways, long details fold away until tapped */
+@media(max-width:768px){
+main .article-hero .article-hero-inner .cta-group.cta-group>a:nth-child(-n+2){flex:1 1 40%!important}.article-body>.fold,.ty-market-wrap{margin-bottom:16px}
+.ty-gallery{display:flex!important;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-right:calc(-1*clamp(22px,6vw,80px));padding-right:clamp(22px,6vw,80px)}
+.ty-gallery::-webkit-scrollbar{display:none}.ty-gallery img{flex:0 0 84%;width:84%;scroll-snap-align:start}
+.fold{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:50px;margin:12px 0 0;padding:12px 16px;background:#141414;border:1px solid #333;border-radius:3px;color:#fff;font:600 .95rem Barlow,sans-serif;text-align:left;cursor:pointer}
+.fold::after,.faq-q button::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid #e07b20;border-bottom:2px solid #e07b20;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.fold[aria-expanded=true]::after,.faq-q button[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+.folded{display:none!important}
+.faq-q{margin:0;border-bottom:1px solid #222}.faq-q button{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;min-height:50px;padding:12px 2px;background:none;border:0;color:inherit;font:inherit;text-transform:inherit;text-align:left;cursor:pointer}.faq-q+p{padding-top:12px}
+}
+</style>
+</head>
 <body>
 
 <nav id="main-nav">
@@ -162,9 +175,9 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
     <h1>New Toyota Hilux Travo &amp; Toyota Commuter <span>– International Export Supply</span></h1>
     <p class="article-hero-intro">The Hilux Travo Overland pickup and the Commuter minibus, brand-new right-hand drive and shipped direct to your port, for overseas dealers, importers, fleet operators and commercial buyers. Tell us your destination port and quantity for a CFR quotation.</p>
     <div class="cta-group" style="justify-content:flex-start">
-      <a href="#quote" class="btn-orange" data-vehicle="Toyota Hilux Travo Overland 2026">Request Toyota Hilux Export Quote</a>
-      <a href="#quote" class="btn-ghost" data-vehicle="Toyota Commuter 2025">Request Toyota Commuter Export Quote</a>
-      <a href="https://wa.me/447831921254?text=Hi%20UK%20Car%20Source%2C%20I%20am%20interested%20in%20the%20Toyota%20Hilux%20Travo%20%2F%20Toyota%20Commuter.%20My%20country%20and%20port%20are%3A%20" class="btn-wa" target="_blank" rel="noopener">WhatsApp UK Car Source</a>
+      <a href="#quote" class="btn-orange" data-vehicle="Toyota Hilux Travo Overland 2026">Hilux Quote</a>
+      <a href="#quote" class="btn-ghost" data-vehicle="Toyota Commuter 2025">Commuter Quote</a>
+      <a href="https://wa.me/447831921254?text=Hi%20UK%20Car%20Source%2C%20I%20am%20interested%20in%20the%20Toyota%20Hilux%20Travo%20%2F%20Toyota%20Commuter.%20My%20country%20and%20port%20are%3A%20" class="btn-wa" target="_blank" rel="noopener">WhatsApp Us</a>
     </div>
   </div>
 </section>
@@ -255,7 +268,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
       <img src="images/toyota/hilux-orange-transport.webp" alt="New Toyota Hilux Travo Overland in orange on a transporter for export" width="1200" height="900" loading="lazy">
     </div>
     <p class="ty-caption">Colour and exact specification are confirmed on your quotation.</p>
-    <div class="cta-group" style="justify-content:flex-start;margin-top:18px"><a href="#quote" class="btn-orange" data-vehicle="Toyota Hilux Travo Overland 2026">Request Toyota Hilux Export Quote</a></div>
+    <div class="cta-group" style="justify-content:flex-start;margin-top:18px"><a href="#quote" class="btn-orange" data-vehicle="Toyota Hilux Travo Overland 2026">Hilux Quote</a></div>
   </section>
 
   <section class="ty-product" id="commuter">
@@ -309,7 +322,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
       </div>
     </div>
     <p class="ty-caption">Colour and exact specification are confirmed on your quotation.</p>
-    <div class="cta-group" style="justify-content:flex-start;margin-top:18px"><a href="#quote" class="btn-orange" data-vehicle="Toyota Commuter 2025">Request Toyota Commuter Export Quote</a></div>
+    <div class="cta-group" style="justify-content:flex-start;margin-top:18px"><a href="#quote" class="btn-orange" data-vehicle="Toyota Commuter 2025">Commuter Quote</a></div>
   </section>
 
   <h2>Toyota Export Opportunities Across <span>Africa, the Caribbean and Asia</span></h2>
@@ -391,14 +404,21 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
   <p>You should assume not. Export vehicles are generally supplied without a Toyota manufacturer warranty in the destination country. Anything that applies to a specific vehicle is confirmed before you order.</p>
   <h3 class="faq-q">Who is responsible for import duty, local compliance and registration?</h3>
   <p>The buyer. Import duty, taxes, local compliance and registration are handled locally. Check the current rules with your customs authority or clearing agent before ordering.</p>
+<script>(function(){if(!window.matchMedia||!matchMedia('(max-width:768px)').matches)return;
+function tog(b,els){b.type='button';b.setAttribute('aria-expanded','false');els.forEach(function(e){e.classList.add('folded')});b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);els.forEach(function(e){e.classList.toggle('folded',!o)})})}
+function fold(sel,label){var e=document.querySelector(sel);if(!e)return;var b=document.createElement('button');b.className='fold';b.textContent=label;e.parentNode.insertBefore(b,e);tog(b,[e])}
+fold('#hilux .data-table','Hilux: full specification');fold('#hilux .data-table~.ty-models','Hilux: equipment and safety');
+fold('#commuter .data-table','Commuter: full specification');fold('#commuter .data-table~.ty-models','Commuter: features and safety');
+fold('.ty-market-wrap','Markets and destination ports');fold('.article-body>.data-table','Price, payment and documents');
+[].forEach.call(document.querySelectorAll('.faq-q'),function(h){var b=document.createElement('button'),p=h.nextElementSibling;b.textContent=h.textContent;h.textContent='';h.appendChild(b);tog(b,[p])})})()</script>
 </div>
 
 <section class="article-cta">
   <h2>Importing Toyota <span style="color:var(--orange)">Pickups or Minibuses?</span></h2>
   <p>Tell us your country, port, model and quantity, and we'll prepare a quotation.</p>
   <div class="cta-group">
-    <a href="#quote" class="btn-orange">Request an Export Quote</a>
-    <a href="https://wa.me/447831921254?text=Hi%20UK%20Car%20Source%2C%20I%20am%20interested%20in%20the%20Toyota%20Hilux%20Travo%20%2F%20Toyota%20Commuter.%20My%20country%20and%20port%20are%3A%20" class="btn-wa" target="_blank" rel="noopener">WhatsApp UK Car Source</a>
+    <a href="#quote" class="btn-orange">Get a Quote</a>
+    <a href="https://wa.me/447831921254?text=Hi%20UK%20Car%20Source%2C%20I%20am%20interested%20in%20the%20Toyota%20Hilux%20Travo%20%2F%20Toyota%20Commuter.%20My%20country%20and%20port%20are%3A%20" class="btn-wa" target="_blank" rel="noopener">WhatsApp Us</a>
   </div>
 </section>
 
