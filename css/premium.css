@@ -298,7 +298,7 @@ a.whatsapp-btn.whatsapp-btn.wa-second{bottom:92px!important}
 /* Header never see-through: solid once scrolled, and always solid on phones so page text can't show behind it */
 nav.scrolled{background:#000!important}
 @media(max-width:768px){nav{background:#000!important;transition:none!important}}
-@media(max-width:768px){.country-hero-content{padding-top:max(clamp(60px,8vh,100px),115px)!important}}
+@media(max-width:768px){.country-hero-content{padding-top:20px!important}.country-hero.over .country-hero-content{padding-top:max(clamp(60px,8vh,100px),115px)!important}}
 /* WhatsApp and enquiry buttons: logo or envelope beside the words, on every page (18 Dec 2026) */
 a:is(.btn-orange,.btn-primary,.btn-ghost)[href*="wa.me"],a:is(.btn-orange,.btn-primary,.btn-ghost,.hero-cta):is([href*="contact.html"],[href^="mailto:"],[href$="#country-enquiry"],[href="#quote"],[href="#exports-cta"]){display:inline-flex!important;align-items:center;justify-content:center;gap:10px}
 a:is(.btn-orange,.btn-primary,.btn-ghost)[href*="wa.me"]::before,a:is(.btn-orange,.btn-primary,.btn-ghost,.hero-cta):is([href*="contact.html"],[href^="mailto:"],[href$="#country-enquiry"],[href="#quote"],[href="#exports-cta"])::before{content:"";width:22px;height:22px;flex:none;background:center/contain no-repeat}
@@ -330,3 +330,15 @@ select{-webkit-appearance:none!important;appearance:none!important;background-im
 .country-hero-content,.steps-section,.why-section,.faq-section,.markets-section,.sourcing-form,main>.sec,.home-about,.dealer-band,.calm-sec,.arrivals-preview .arrivals-inner{padding-left:16px!important;padding-right:16px!important}
 }
 .process-steps .step-num{width:auto!important;min-width:60px}
+/* Phones: two buttons together always sit side by side; three stay stacked but slim */
+@media(max-width:768px){
+main :is(.cta-group,.pair){display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:8px!important;align-items:stretch!important}
+main :is(.cta-group,.pair)>a:first-child:nth-last-child(2),main :is(.cta-group,.pair)>a:first-child:nth-last-child(2)~a{flex:1 1 0!important;min-width:0!important;width:auto!important;display:flex!important;align-items:center;justify-content:center;gap:7px!important;margin:0!important;padding:6px 8px!important;min-height:46px;font-size:.82rem!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.2!important;text-align:center!important;white-space:normal!important}
+main :is(.cta-group,.pair)>a:first-child:nth-last-child(2)::before,main :is(.cta-group,.pair)>a:first-child:nth-last-child(2)~a::before{width:17px!important;height:17px!important;margin:0!important;flex:none}
+}
+@media(max-width:370px){main :is(.cta-group,.pair)>a:first-child:nth-last-child(2),main :is(.cta-group,.pair)>a:first-child:nth-last-child(2)~a{font-size:.74rem!important;letter-spacing:.01em!important;gap:5px!important;padding:6px 4px!important}}
+@media(max-width:768px){
+main :is(.cta-group,.pair)>a.btn-wa{border:1px solid #666!important;border-radius:3px}
+main :is(.cta-group,.pair)>a:first-child:nth-last-child(3),main :is(.cta-group,.pair)>a:first-child:nth-last-child(3)~a{flex:1 1 100%!important;display:flex!important;align-items:center;justify-content:center;gap:8px!important;margin:0!important;padding:6px 10px!important;min-height:46px;font-size:.82rem!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.2!important;text-align:center!important}
+main :is(.cta-group,.pair)>a:first-child:nth-last-child(3):not(.btn-line)::before,main :is(.cta-group,.pair)>a:first-child:nth-last-child(3)~a::before{width:17px!important;height:17px!important;margin:0!important;flex:none}
+}
