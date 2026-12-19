@@ -353,3 +353,14 @@ main :is(.cta-group,.pair)>a:first-child:nth-last-child(3):not(.btn-line)::befor
 .fold-q button[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 .fold-a{margin:0!important;padding:12px 2px 16px!important;font-size:.92rem!important;color:#bbb!important}
 }
+/* Phones: slim header (64px instead of about 95 to 107), and everything below it moved up to match */
+@media(max-width:768px){
+body>nav{height:64px!important;min-height:0!important;padding:0 16px!important}
+body>nav .logo-wrap img{width:150px!important;max-width:none!important;height:auto!important;margin:-21px 0 -28px -36px}
+.page-hero>.hero-bg,main #parts-hero>.hero-bg,.country-hero:not(.over)>.country-hero-bg{margin-top:64px!important}
+main .reviews-page{padding-top:92px!important}
+.article-hero,main .guides-hero{padding-top:64px!important}
+.article-hero-inner{padding-top:24px!important}
+.country-hero.over .country-hero-content{padding-top:84px!important}
+[id]{scroll-margin-top:80px}
+}
