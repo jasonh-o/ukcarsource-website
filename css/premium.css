@@ -342,3 +342,14 @@ main :is(.cta-group,.pair)>a.btn-wa{border:1px solid #666!important;border-radiu
 main :is(.cta-group,.pair)>a:first-child:nth-last-child(3),main :is(.cta-group,.pair)>a:first-child:nth-last-child(3)~a{flex:1 1 100%!important;display:flex!important;align-items:center;justify-content:center;gap:8px!important;margin:0!important;padding:6px 10px!important;min-height:46px;font-size:.82rem!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.2!important;text-align:center!important}
 main :is(.cta-group,.pair)>a:first-child:nth-last-child(3):not(.btn-line)::before,main :is(.cta-group,.pair)>a:first-child:nth-last-child(3)~a::before{width:17px!important;height:17px!important;margin:0!important;flex:none}
 }
+/* Phones: fold-out questions (js/fold.js) */
+@media(max-width:768px){
+.folded{display:none!important}
+.fold-grid{display:block!important}
+.fold-box{border-top:0!important;padding:0!important;margin:0!important;background:none!important}
+.fold-q{margin:0!important;border-bottom:1px solid #262626}
+.fold-q button{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;min-height:50px;padding:12px 2px;background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;cursor:pointer}
+.fold-q button::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid #e07b20;border-bottom:2px solid #e07b20;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.fold-q button[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+.fold-a{margin:0!important;padding:12px 2px 16px!important;font-size:.92rem!important;color:#bbb!important}
+}
