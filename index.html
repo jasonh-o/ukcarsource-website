@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preload" as="image" href="images/home-page-hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="images/home-page-hero-900.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/home-page-hero.webp" media="(min-width:769px)" fetchpriority="high">
 <link rel="preload" as="style" href="/css/premium.css?v=20261219d">
 <title>UK Car Sourcing & Export | UK Car Source</title>
 <meta name="keywords" content="UK car sourcing, car sourcing UK, UK car export, car export UK, export car from UK, import car from UK, import car UK, buy a car from UK, buy car from UK, UK vehicle export, UK car import, car sourcing specialist UK, car broker UK, vehicle broker UK, prestige car sourcing UK, luxury car sourcing UK, RHD car export UK, vehicle sourcing UK, used prestige cars UK, second hand luxury cars UK, VAT qualifying car export UK, used car export UK, new car export UK, Mercedes export UK, BMW export UK, Range Rover export UK, Porsche export UK, Audi export UK, Rolls-Royce export UK, Bentley export UK, Ferrari export UK, Lamborghini export UK, GMC export UK">
@@ -57,7 +58,7 @@ p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:1
 .cta-group{display:flex;gap:16px;flex-wrap:wrap}
 
 /* HOME HERO */
-#home-hero .hero-bg{background-image:url('images/home-page-hero.webp');filter:brightness(1.15)}
+#home-hero .hero-bg{background-image:url('images/home-page-hero.webp');filter:brightness(1.15)}@media(max-width:768px){#home-hero .hero-bg{background-image:url('images/home-page-hero-900.webp')}}
 #home-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.92) 0%,rgba(0,0,0,.78) 30%,rgba(0,0,0,.38) 58%,rgba(0,0,0,0) 75%)}
 
 /* QUICK LINKS STRIP */
