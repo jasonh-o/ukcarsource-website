@@ -370,3 +370,18 @@ main .reviews-page{padding-top:92px!important}
 body nav .logo-wrap picture img{width:124px!important;max-width:none!important;height:auto!important;margin:28px 0 28px calc(clamp(22px,6vw,80px) - clamp(18px,4vw,48px))!important;transform:none!important}
 @media(max-width:1024px){body nav .logo-wrap picture img{width:112px!important;margin-top:14px!important;margin-bottom:14px!important}}
 @media(max-width:768px){body nav .logo-wrap picture img{width:76px!important;margin:0!important}}
+
+/* One text standard for every page (Jan 2027) */
+html:not(:lang(el),:lang(ru)) body:not(.home) h1:not(#x){font-size:clamp(1.8rem,5vw,4rem)!important;line-height:1.05!important;letter-spacing:.02em!important;text-transform:uppercase!important}
+body h2:not(#x,.ta-h2,.news-head h2,footer h2,[role=dialog] h2){font-family:'Barlow Condensed',sans-serif!important;font-size:clamp(1.5rem,2.9vw,2.4rem)!important;line-height:1.12!important;letter-spacing:0!important;text-transform:none!important}
+body h3:not(#x,footer h3,[role=dialog] h3){font-family:'Barlow Condensed',sans-serif!important;font-size:1.2rem!important;font-weight:600!important;line-height:1.3!important;letter-spacing:.01em!important;text-transform:none!important}
+:is(main,section,.article-body,.info-section) p:not(#x,footer p,[role=dialog] p,#ukcs-consent p,.hero-trust,.sb-t,.sb-legal,.where,.news-note,.hint,.kia-caption,.ty-caption,.ta-stepname,.ta-saved){font-size:.95rem!important;font-weight:400!important;line-height:1.7!important}
+:is(.article-body,.info-section) :is(ul,ol)>li:not(#x){font-size:.95rem!important;line-height:1.7!important}
+:is(main,section,.article-body,.info-section) :is(p[style*="font-size"],.guide-card p,.val-card p,.cat-card p,.market-card p,.why-card p,.part-card p,.svc-card p,.sidebar-card p,.fb p,.sei p,.story p):not(#x#x){font-size:.875rem!important;line-height:1.6!important}
+:is(.hero-sub,.article-hero-intro,.country-hero-content>p,.article-hero-inner>p,.guides-hero-inner>p):not(#x#x#x){font-size:1rem!important;font-weight:400!important;line-height:1.65!important}
+@media(min-width:769px){:is(.btn-primary,.btn-orange):not(#x,nav *){font-size:.9rem!important}}
+body h2[style*="1.1rem,1.6vw"]:not(#x#x){font-size:1.2rem!important;font-weight:600!important;letter-spacing:.01em!important;line-height:1.3!important}
+@media(min-width:769px){:is(.mc,.tight) h1:not(#x){max-width:29vw}.tight h1:not(#x){max-width:37vw}}
+@media(max-width:768px){body.home h1:not(#x){font-size:1.8rem!important;line-height:1.05!important}}
+body.home .home-about .home-about-img:not(#x){aspect-ratio:900/516!important;height:auto!important;min-height:0!important}body.home .home-about-img img:not(#x){object-position:center!important}
+@media(min-width:769px){body.home .home-about .home-about-img:not(#x){margin:0!important;align-self:center!important;border-radius:4px}}
