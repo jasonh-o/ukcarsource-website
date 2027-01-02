@@ -375,7 +375,7 @@ document.addEventListener("touchend",tap,{passive:true});
 bb.onclick=start;kb.onclick=function(){if(off||no)return start();off=true;wait=0;vid()};
 b.onclick=function(){var v=V();if(!v.muted&&!v.paused)v.muted=true;else{v.muted=false;v.currentTime=0;off=false;wait=0;v.play().catch(function(){})}lab()};
 li.forEach(function(l,k){l.firstChild.onclick=function(){if(!calm||k===1)off=false;go(k)}});
-tb.forEach(function(x,k){x.onpointerenter=function(){load(k)};x.onclick=function(){if(k===car)return;V().muted=true;car=k;load(k);if(!calm)off=false;tb.forEach(function(y,m){y.setAttribute("aria-pressed",m===k)});st.forEach(function(y,m){y.classList.toggle("on",m===k)});h.textContent=T[k][0];li.forEach(function(l,m){l.querySelector("span").textContent=T[k][m+1]});go(0)}})})();</script>
+tb.forEach(function(x,k){x.onpointerenter=function(){load(k)};x.onclick=function(){if(k===car)return;V().muted=true;car=k;load(k);if(!calm)off=false;tb.forEach(function(y,m){y.setAttribute("aria-pressed",m===k)});st.forEach(function(y,m){y.classList.toggle("on",m===k)});h.innerHTML=T[k][0].replace(/(, from )(.*)/,"$1<span>$2</span>");li.forEach(function(l,m){l.querySelector("span").textContent=T[k][m+1]});go(0)}})})();</script>
 
 <!-- LATEST ARRIVALS -->
 <div class="arrivals-preview">
