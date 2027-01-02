@@ -44,9 +44,9 @@ p{font-size:clamp(.88rem,1vw,.92rem);color:#ccc;line-height:1.82;margin-bottom:1
 .btn-orange:hover{background:var(--orange-light);transform:translateY(-2px)}
 .cta-group{display:flex;gap:16px;flex-wrap:wrap}
 /* ABOUT SPECIFIC */
-#about-hero .hero-bg{background-image:url('images/about-page-hero.webp');background-position:center 40%}@media(max-width:768px){/* ABOUT SPECIFIC */
-#about-hero .hero-bg{background-image:url('images/about-page-hero-900.webp')}}
-#about-hero .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 30%,rgba(0,0,0,.22) 55%,rgba(0,0,0,0) 72%)}
+@media(min-width:769px){#about-hero{background:#0a0a0a}#about-hero .hero-bg{top:110px;background-image:url('images/about-911-air-freight.webp');background-position:82% top}
+#about-hero .hero-overlay{background:radial-gradient(ellipse 52% 44% at 12% 62%,rgba(10,10,10,.86) 0%,rgba(10,10,10,.68) 50%,rgba(10,10,10,0) 100%)}}
+@media(max-width:768px){#about-hero .hero-bg{background-image:url('images/about-911-air-freight-900.webp');background-position:center!important;aspect-ratio:900/516!important}}
 .about-body{max-width:calc(var(--max) + 2*clamp(22px,6vw,80px));margin:0 auto;padding:clamp(64px,8vw,96px) clamp(22px,6vw,80px)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,6vw,80px);align-items:start}
 .about-img{overflow:hidden;border-radius:3px}
@@ -254,11 +254,11 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
 
 /* wa-standard */.whatsapp-btn{position:fixed!important;bottom:28px!important;right:28px!important;left:auto!important;z-index:999!important;display:flex!important;align-items:center!important;gap:10px!important;background:#25D366!important;color:#fff!important;text-decoration:none!important;padding:12px 18px 12px 14px!important;border-radius:50px!important;width:auto!important;height:auto!important;box-shadow:0 4px 20px rgba(37,211,102,.4)!important;font-family:'Barlow',sans-serif!important;font-size:.82rem!important;font-weight:600!important}.whatsapp-btn svg{width:22px!important;height:22px!important;fill:#fff!important;flex-shrink:0}.whatsapp-btn .wa-short{display:inline!important}.whatsapp-btn .wa-long{display:none!important}@media(max-width:768px){.whatsapp-btn{bottom:0!important;right:0!important;left:0!important;border-radius:0!important;justify-content:center!important;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))!important;font-size:.92rem!important;box-shadow:0 -2px 16px rgba(0,0,0,.35)!important}.whatsapp-btn .wa-short{display:none!important}.whatsapp-btn .wa-long{display:inline!important}body{padding-bottom:calc(56px + env(safe-area-inset-bottom,0px))!important}}
 </style>
-  <link rel="preload" as="image" href="images/about-page-hero-900.webp" media="(max-width:768px)" fetchpriority="high">
-<link rel="preload" as="image" href="images/about-page-hero.webp" media="(min-width:769px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/about-911-air-freight-900.webp" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/about-911-air-freight.webp" media="(min-width:769px)" fetchpriority="high">
   <meta property="og:title" content="About UK Car Source: Founder-Led UK Car Sourcing &amp; Export | UK Car Source">
   <meta property="og:description" content="Founder-led UK car sourcing and export, based on the Kent / South-East London border. 15+ years in the UK car trade and exporter experience in 11 countries.">
-  <meta property="og:image" content="https://www.ukcarsource.com/images/about-page-hero-share.jpg">
+  <meta property="og:image" content="https://www.ukcarsource.com/images/about-911-air-freight-share.jpg">
   <meta property="og:url" content="https://www.ukcarsource.com/about.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
@@ -285,7 +285,7 @@ footer{background:#050505;border-top:1px solid #181818;padding:clamp(22px,2.5vw,
   </a>
   <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li class="hx"><a href="/export.html">Export Cars</a><button type="button" class="xt" aria-label="Show export menu" aria-expanded="false" aria-controls="m-ex"></button><div class="xm" id="m-ex"><div><b>Buy</b><a href="/export.html">Export Overview</a><a href="/uk-cars-for-export.html">New Car Deals</a><a href="/sourcing.html">Worldwide Sourcing</a><a href="/cars-from-germany-export.html">Left-Hand Drive</a><a href="/commercial-vehicle-export.html">Commercial</a><a href="/parts.html">Parts</a></div><div><b>Prestige</b><a href="/rolls-royce-export.html">Rolls-Royce</a><a href="/bentley-export.html">Bentley</a><a href="/mercedes-export.html">Mercedes-Benz</a><a href="/land-rover-export.html">Land Rover</a><a href="/porsche-export.html">Porsche</a><a href="/audi-export.html">Audi</a></div></div></li>
+    <li class="hx"><a href="/export.html">Export Cars</a><button type="button" class="xt" aria-label="Show export menu" aria-expanded="false" aria-controls="m-ex"></button><div class="xm" id="m-ex"><div><b>Buy</b><a href="/export.html">Export Overview</a><a href="/uk-cars-for-export.html">New Car Deals</a><a href="/sourcing.html">Worldwide Sourcing</a><a href="/cars-from-germany-export.html">Left-Hand Drive</a><a href="/commercial-vehicle-export.html">Commercial</a><a href="/motorcycle-export.html">Motorcycles</a><a href="/parts.html">Parts</a></div><div><b>Prestige</b><a href="/rolls-royce-export.html">Rolls-Royce</a><a href="/bentley-export.html">Bentley</a><a href="/mercedes-export.html">Mercedes-Benz</a><a href="/land-rover-export.html">Land Rover</a><a href="/porsche-export.html">Porsche</a><a href="/audi-export.html">Audi</a></div></div></li>
     <li class="hx"><a href="/export.html#destinations">Countries</a><button type="button" class="xt" aria-label="Show countries menu" aria-expanded="false" aria-controls="m-co"></button><div class="xm" id="m-co"><div><b>Where We Export</b><a href="/export.html#destinations">All Countries</a><a href="/asia-rhd-vehicle-export.html">Asia</a><a href="/caribbean-vehicle-export.html">Caribbean</a></div></div></li>
     <li class="hx"><a href="/trade-dealer-supply.html">Dealers</a><button type="button" class="xt" aria-label="Show dealers menu" aria-expanded="false" aria-controls="m-de"></button><div class="xm" id="m-de"><div><b>Trade Vehicles</b><a href="/trade-dealer-supply.html">Trade Supply</a><a href="/uk-cars-for-export.html">New Car Deals</a><a href="/toyota-hilux-commuter-export.html">New Toyota Hilux &amp; Commuter</a><a href="/kia-hybrid-caribbean-dealers.html">New Kia Hybrids</a></div><div><b>Account</b><a href="/trading-application.html">Trading Application</a><a href="/letter-of-credit-vehicle-export.html">Payment Options</a></div></div></li>
     <li><a href="/uk-car-buying-service.html">UK Buyers</a></li>
